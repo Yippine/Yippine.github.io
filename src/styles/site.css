@@ -47,6 +47,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
   border-bottom: 1px solid var(--border); line-height: 1.4;
 }
 .site-header .brand { font-weight: 700; font-size: 1.15rem; color: var(--fg); text-decoration: none; }
+.site-header .brand { white-space: nowrap; }
 .site-header nav a { margin-left: 1.25rem; color: var(--muted); text-decoration: none; }
 .site-header nav a[aria-current] { color: var(--fg); font-weight: 600; }
 .site-footer { margin: 4rem auto 2rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
@@ -125,16 +126,30 @@ h2.plain { border: 0; margin-top: 1rem; }
 /* —— 英文文章：不需要中文的寬鬆行高與字距 —— */
 body.lang-en { --line-height: 1.7; --letter-spacing: 0; font-size: 18px; --font-body: "Inter", "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", "DejaVu Sans", sans-serif; }
 body.lang-en .hero2 h1 { font-size: 2rem; }
-/* —— 中文正文：一行約 24～28 全形字，句尾斷行已在原稿 —— */
-body.lang-zh .post { --content-width: 40rem; }
+/* —— 文章版面：一條置中的文字欄，影片、表格、程式碼、公式可以更寬，但全部對齊同一條中線 ——
+   --measure＝文字欄寬：中文 24 全形字（17px 字＋字距）、英文約 48 半形字；大標、小標、內文、清單、引言、圖都在欄內
+   --wide＝寬區塊上限。置中的是區塊本身，不是區塊裡的文字；欄寬用 px 定死，標題字級再大也不會撐寬 */
+.post { --measure: calc(24.6 * 17px); --wide: 46rem; }
+body.lang-en .post { --measure: 481px; }
+.post > * { max-width: var(--measure); margin-inline: auto; }
+.post > .video, .post > table, .post > pre, .post > .katex-display { max-width: min(100%, var(--wide)); margin-inline: auto; }
+.post > table, .post > pre, .post > .katex-display { width: fit-content; }
+.post > pre { min-width: min(100%, var(--measure)); }
+.post > a.crumb { display: block; width: fit-content; margin-left: max(0px, calc((100% - var(--measure)) / 2)); }
+/* 標題在文字欄內換行：中文按分句整段換行（plugins/heading-phrases.mjs），不把詞拆開 */
+.post h1 { font-size: 1.55rem; line-height: 1.5; }
+.post h2 { font-size: 1.3rem; }
+.post h1, .post h2, .post h3 { text-wrap: balance; }
+.phrase { display: inline-block; text-wrap: balance; }
+body.lang-zh .post :is(h1, h2, h3) { word-break: keep-all; }
 .post p, .post li, .post blockquote { text-wrap: pretty; }
+/* 圖說：靠左對齊文字欄，多行時不逐行置中 */
+.post > p:has(> img) + p { text-align: left; }
+/* 表格：英文單字不從中間切斷，窄螢幕改成左右滑動 */
+.post th, .post td { overflow-wrap: break-word; }
 /* 句句分行的閱讀排版：段距收緊，像逐句呼吸而不是逐段隔開 */
 body.lang-zh .post p { margin-bottom: .6em; }
 body.lang-zh .post blockquote p { margin-bottom: .4em; }
-
-/* —— 行寬：中文最多 24 全形字、英文最多 48 半形字（標題、表格、圖不受限）—— */
-body.lang-zh .post > p, body.lang-zh .post > ul, body.lang-zh .post > ol, body.lang-zh .post > blockquote { max-width: 24.6em; }
-body.lang-en .post > p, body.lang-en .post > ul, body.lang-en .post > ol, body.lang-en .post > blockquote { max-width: 48ch; }
 /* 麵包屑：小標籤樣式 */
 a.crumb { display: inline-block; margin: .2rem 0 0; padding: .1em .8em; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); border-radius: 999px; line-height: 1.7; }
 a.crumb::before { content: "◂ "; }
@@ -145,3 +160,7 @@ lite-yt button { position: absolute; inset: 0; width: 100%; border: 0; backgroun
 lite-yt button::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 4.5rem; height: 3.2rem; border-radius: 14px; background: rgba(0,0,0,.72); }
 lite-yt button::before { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-40%, -50%); z-index: 1; border-style: solid; border-width: .8rem 0 .8rem 1.3rem; border-color: transparent transparent transparent #fff; }
 lite-yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* 手機頁首：站名不斷行，選單收緊 */
+@media (max-width: 480px) { .site-header nav { display: flex; align-items: center; } .site-header nav a, .site-header nav a.lang-switch { margin-left: .8rem; font-size: .9rem; white-space: nowrap; } }
+/* 手機：播放鍵縮小，不蓋住封面字 */
+@media (max-width: 640px) { lite-yt button::after { width: 3.2rem; height: 2.2rem; border-radius: 10px; } lite-yt button::before { border-width: .55rem 0 .55rem .9rem; } }
