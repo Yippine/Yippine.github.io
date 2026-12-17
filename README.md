@@ -1,11 +1,11 @@
 # yippine.github.io
 
-義平的部落格：<https://yippine.github.io>。用 [Astro](https://astro.build) 建置，推到 `main` 後由 GitHub Actions 自動部署。
+Yippine's engineering blog: <https://yippine.github.io>. Built with [Astro](https://astro.build); every push to `main` is deployed by GitHub Actions.
 
-| 要做的事 | 改哪裡 |
+| To… | Edit |
 |---|---|
-| 發一篇新文章 | 正文放 `src/content/fos/{slug}.md`，並把 `src/data/series.json` 該篇的 `written` 改成 `true` |
-| 加文章圖 | 放 `public/img/`，直版圖檔名以 `-v.png` 結尾 |
-| 改樣式 | `src/styles/site.css` |
+| Publish a post | Add `src/content/fos/{slug}.md`, then set `written` to `true` for that slug in `src/data/series.json` |
+| Add a figure | Put it in `public/img/`; vertical figures end in `-v.png` |
+| Change the look | `src/styles/site.css` |
 
-本機預覽：`npm ci && npm run dev`
+Preview locally: `npm ci && npm run dev`
