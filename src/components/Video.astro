@@ -1,0 +1,25 @@
+---
+// YouTube 嵌入（隱私模式＋點了才載入）。影片 id 寫在 src/data/video.json；空字串＝尚未公開，整塊不顯示
+import video from '../data/video.json';
+const { title = 'FOS Overview' } = Astro.props;
+const id = video.id;
+---
+{id && (
+  <div class="video">
+    <lite-yt data-id={id} data-title={title} style={`background-image:url(https://i.ytimg.com/vi/${id}/hqdefault.jpg)`}>
+      <button type="button" aria-label={`Play: ${title}`}></button>
+    </lite-yt>
+  </div>
+  <script is:inline>
+    customElements.get('lite-yt') || customElements.define('lite-yt', class extends HTMLElement {
+      connectedCallback() {
+        this.addEventListener('click', () => {
+          const f = document.createElement('iframe');
+          f.src = `https://www.youtube-nocookie.com/embed/${this.dataset.id}?autoplay=1&rel=0`;
+          f.title = this.dataset.title; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+          this.replaceChildren(f);
+        }, { once: true });
+      }
+    });
+  </script>
+)}

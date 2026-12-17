@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
-import { ui, seriesOf, fosUrl, VIDEO_URL, type Lang } from '../i18n';
+import { ui, seriesOf, fosUrl, type Lang } from '../i18n';
+import Video from './Video.astro';
+import video from '../data/video.json';
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const series = seriesOf(lang);
@@ -20,13 +22,14 @@ const fig = lang === 'en' ? '/img/en/00-overview-fig1-v.png' : '/img/00-overview
       </div>
       <p class="cta">
         <a class="btn" href={fosUrl(lang, first.slug)}>{t.readFirst} →</a>
-        <a class="btn ghost" href={VIDEO_URL} rel="noopener">{t.video}</a>
+        {video.id && <a class="btn ghost" href="#video">{t.video}</a>}
       </p>
     </div>
     <a class="hero2-fig" href={fosUrl(lang, first.slug)} aria-label={first.title}>
       <img src={fig} alt={first.title} width="480" height="658" />
     </a>
   </section>
+  {video.id && <section id="video"><h2 class="plain">{t.video}</h2><Video title={t.video} /></section>}
   <section>
     <h2 class="plain">{t.latest}</h2>
     <ul class="cards">
