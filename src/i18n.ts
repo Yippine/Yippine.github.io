@@ -1,7 +1,7 @@
 import zhSeries from './data/series.json';
 import enSeries from './data/series.en.json';
 export type Lang = 'zh' | 'en';
-export const VIDEO_URL = 'https://drive.google.com/drive/folders/1HNl47SND_ReEmziNt2sy73fYIZ7kzCy_';
+
 export const ui = {
   zh: {
     htmlLang: 'zh-Hant', locale: 'zh_TW', prefix: '', brand: '義平',
@@ -14,10 +14,10 @@ export const ui = {
     statSkills: 'Skills', statWords: 'AI 每次要讀的字', statSkillsV: '226 → 513', statWordsV: '−15%',
     latest: '最新文章', all: '全部文章', overview: '總覽', nth: (n: number) => `第 ${n} 篇`,
     seriesTitle: 'Formula OS 系列文章', seriesDesc: 'Formula OS 系列文章清單',
-    seriesIntro: '建議先讀第 0 篇總覽，再依興趣點進各篇。標「撰寫中」的篇章還沒寫完，網址先保留。',
+    seriesIntro: 'Formula OS（FOS）用數學公式的寫法管理 AI 的規則與技能：Skills 從 226 個長到 513 個，AI 每次開工要讀的字反而少了 15%。這個系列照我踩坑的順序，一篇一個坑，講它怎麼長出來。從總覽開始，再挑有興趣的篇章。',
     pending: '撰寫中', pendingDesc: '這篇還在寫',
     pendingBody: '這篇還沒寫完，寫好會直接出現在這個網址。可以先讀', pendingLink: '系列總覽', pendingTail: '，裡面有這一段的重點。',
-    video: '總覽影片（5 分鐘）', videoText: '不想讀字，就看這支 5 分鐘影片。',
+    video: '總覽影片（5 分鐘）',
     seriesSub: '23 篇，從爆炸循環一路寫到 AI 大腦',
   },
   en: {
@@ -31,10 +31,10 @@ export const ui = {
     statSkills: 'Skills', statWords: 'Words the AI reads per run', statSkillsV: '226 → 513', statWordsV: '−15%',
     latest: 'Latest', all: 'All posts', overview: 'Overview', nth: (n: number) => `Part ${n}`,
     seriesTitle: 'The Formula OS series', seriesDesc: 'All posts in the Formula OS series',
-    seriesIntro: 'Start with part 0, the overview, then jump to whatever interests you. Posts marked “In progress” are not written yet; their URLs are reserved.',
+    seriesIntro: "Formula OS (FOS) manages an AI's rules and skills with math-formula notation: Skills grew from 226 to 513, and the AI reads 15% fewer words each time it starts work. This series follows the pitfalls in the order I hit them, one post per pitfall. Start with the overview, then pick what interests you.",
     pending: 'In progress', pendingDesc: 'Still being written',
     pendingBody: 'This post is not finished yet and will appear at this URL when it is. In the meantime, read the ', pendingLink: 'series overview', pendingTail: ', which covers this part.',
-    video: 'Overview video (5 min)', videoText: 'Prefer watching? This 5-minute video covers the same ground.',
+    video: 'Overview video (5 min)',
     seriesSub: '23 posts, from the explosion loop to an AI brain',
   },
 } as const;

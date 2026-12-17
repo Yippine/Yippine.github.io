@@ -131,3 +131,17 @@ body.lang-zh .post { --content-width: 40rem; }
 /* 句句分行的閱讀排版：段距收緊，像逐句呼吸而不是逐段隔開 */
 body.lang-zh .post p { margin-bottom: .6em; }
 body.lang-zh .post blockquote p { margin-bottom: .4em; }
+
+/* —— 行寬：中文最多 24 全形字、英文最多 48 半形字（標題、表格、圖不受限）—— */
+body.lang-zh .post > p, body.lang-zh .post > ul, body.lang-zh .post > ol, body.lang-zh .post > blockquote { max-width: 24.6em; }
+body.lang-en .post > p, body.lang-en .post > ul, body.lang-en .post > ol, body.lang-en .post > blockquote { max-width: 48ch; }
+/* 麵包屑：小標籤樣式 */
+a.crumb { display: inline-block; margin: .2rem 0 0; padding: .1em .8em; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); border-radius: 999px; line-height: 1.7; }
+a.crumb::before { content: "◂ "; }
+/* 影片：16:9，點擊才載入 */
+.video { margin: 1.2rem 0; }
+lite-yt { display: block; position: relative; aspect-ratio: 16 / 9; background: #000 center / cover; border-radius: 10px; cursor: pointer; overflow: hidden; }
+lite-yt button { position: absolute; inset: 0; width: 100%; border: 0; background: transparent; cursor: pointer; }
+lite-yt button::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 4.5rem; height: 3.2rem; border-radius: 14px; background: rgba(0,0,0,.72); }
+lite-yt button::before { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-40%, -50%); z-index: 1; border-style: solid; border-width: .8rem 0 .8rem 1.3rem; border-color: transparent transparent transparent #fff; }
+lite-yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
