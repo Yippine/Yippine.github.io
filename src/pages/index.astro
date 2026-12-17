@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import series from '../data/series.json';
+const written = series.filter((s) => s.written);
+---
+<Base title="義平">
+  <section class="hero">
+    <h1>嗨，我是義平</h1>
+    <p>我在做一套叫 <strong>Formula OS（FOS）</strong>的東西：用數學公式的寫法管理 AI 的規則與技能，讓 Skills 越長越多、AI 要讀的字卻越來越少。這裡記錄它是怎麼一個坑一個坑長出來的。</p>
+  </section>
+  <section>
+    <h2>FOS 系列</h2>
+    <p>從總覽開始讀，再依興趣點進各篇。</p>
+    <ul class="post-list">
+      {written.map((s) => (
+        <li><a href={`/fos/${s.slug}/`}>{s.title}</a><span class="meta">{s.n === 0 ? '總覽' : `第 ${s.n} 篇`}</span></li>
+      ))}
+    </ul>
+    <p><a href="/fos/">看完整系列清單（其餘撰寫中）→</a></p>
+  </section>
+</Base>

@@ -1,0 +1,186 @@
+[
+ {
+  "n": 0,
+  "title": "Skills 從 226 個長到 513 個，AI 要讀的字反而少了 15%：我用數學公式養出一個不崩的 Skills 生態系",
+  "ep": "全部",
+  "time": "—",
+  "slug": "00-overview",
+  "written": true
+ },
+ {
+  "n": 1,
+  "title": "我想要一顆會自己長大的 AI 大腦",
+  "ep": "E0",
+  "time": "2025-03～06",
+  "slug": "01-e0-ai-core-vision",
+  "written": false
+ },
+ {
+  "n": 2,
+  "title": "Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環",
+  "ep": "E1",
+  "time": "2025 前期～09",
+  "slug": "02-e1-explosion-loop",
+  "written": false
+ },
+ {
+  "n": 3,
+  "title": "從分類到數學：公式成為人和 AI 的終極橋梁",
+  "ep": "E2",
+  "time": "2025-09-18",
+  "slug": "03-e2-units-and-operators",
+  "written": false
+ },
+ {
+  "n": 4,
+  "title": "不自己造輪子：從 MCP Server 改成純 Prompt 子代理",
+  "ep": "E3",
+  "time": "2025-09-22",
+  "slug": "04-e3-prompt-subagent",
+  "written": false
+ },
+ {
+  "n": 5,
+  "title": "從 npm 到一行安裝的 Claude Code Plugins",
+  "ep": "E4",
+  "time": "2025-12-30",
+  "slug": "05-e4-claude-code-plugin",
+  "written": false
+ },
+ {
+  "n": 6,
+  "title": "被動框架變主動大腦：匯回你的 AI 大腦",
+  "ep": "E5",
+  "time": "2026-02～03",
+  "slug": "06-e5-back-to-ai-core",
+  "written": false
+ },
+ {
+  "n": 7,
+  "title": "公式是 DNA，不是百科全書",
+  "ep": "E6",
+  "time": "2026-04-01",
+  "slug": "07-e6-formula-as-dna",
+  "written": false
+ },
+ {
+  "n": 8,
+  "title": "AI 會漏，程式不會：Hook 規則閘",
+  "ep": "E7",
+  "time": "2026-04-12",
+  "slug": "08-e7-hooks",
+  "written": false
+ },
+ {
+  "n": 9,
+  "title": "201 個 Skills 要不要分類管理？",
+  "ep": "E8",
+  "time": "2026-05-24",
+  "slug": "09-e8-flat-skills",
+  "written": false
+ },
+ {
+  "n": 10,
+  "title": "刪掉 88 個 Skills 說明，AI 照樣能選對",
+  "ep": "E9",
+  "time": "2026-06-10",
+  "slug": "10-e9-no-description",
+  "written": false
+ },
+ {
+  "n": 11,
+  "title": "Skills 多了誰來管：推薦引擎與自管理",
+  "ep": "E10",
+  "time": "2026-06-10～15",
+  "slug": "11-e10-recommend-engine",
+  "written": false
+ },
+ {
+  "n": 12,
+  "title": "給 AI 記憶、情緒和心跳",
+  "ep": "E11",
+  "time": "2026-06～10",
+  "slug": "12-e11-memory-emotion-heartbeat",
+  "written": false
+ },
+ {
+  "n": 13,
+  "title": "一個人指揮一百個 AI 視窗：討論端與開發端",
+  "ep": "E12",
+  "time": "2026-07-04→10-15",
+  "slug": "13-e12-session-bus",
+  "written": false
+ },
+ {
+  "n": 14,
+  "title": "同一套規矩，正式機和開發機不同強度",
+  "ep": "E19",
+  "time": "2026-10-21",
+  "slug": "14-e19-prod-mode",
+  "written": false
+ },
+ {
+  "n": 15,
+  "title": "把個資搬出筆記，FOS 才能開源",
+  "ep": "E13",
+  "time": "2026-09-19",
+  "slug": "15-e13-separate-data",
+  "written": false
+ },
+ {
+  "n": 16,
+  "title": "只跟一個中心說話：一句話派出十個 AI 視窗",
+  "ep": "E14",
+  "time": "2026-10-15～11",
+  "slug": "16-e14-hub",
+  "written": false
+ },
+ {
+  "n": 17,
+  "title": "中心端不寫程式：接管三階段",
+  "ep": "E20",
+  "time": "2026-10-28",
+  "slug": "17-e20-hub-takeover",
+  "written": false
+ },
+ {
+  "n": 18,
+  "title": "帳本決定行為：決策、模型與偏好",
+  "ep": "E15",
+  "time": "2026-10-15→11-27",
+  "slug": "18-e15-ledgers",
+  "written": false
+ },
+ {
+  "n": 19,
+  "title": "當 AI 中心開始有自己的人格和帳本",
+  "ep": "E21",
+  "time": "2026-11-27",
+  "slug": "19-e21-hub-persona",
+  "written": false
+ },
+ {
+  "n": 20,
+  "title": "精煉與補全：規則只減不增",
+  "ep": "E16",
+  "time": "2026-11-06→11-29",
+  "slug": "20-e16-refine-complete",
+  "written": false
+ },
+ {
+  "n": 21,
+  "title": "只要四層，每個 Skills 都用同一張表看懂",
+  "ep": "E18",
+  "time": "2026-11-29",
+  "slug": "21-e18-drap",
+  "written": false
+ },
+ {
+  "n": 22,
+  "title": "額度吃緊時，同一包給三家 AI 用",
+  "ep": "E17",
+  "time": "2026-12-07～10",
+  "slug": "22-e17-multi-host",
+  "written": false
+ }
+]

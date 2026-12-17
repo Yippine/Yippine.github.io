@@ -1,0 +1,43 @@
+---
+import '../styles/site.css';
+import 'katex/dist/katex.min.css';
+interface Props { title: string; description?: string; image?: string; article?: boolean; noindex?: boolean }
+const { title, description = '義平的技術筆記：Formula OS、AI Agent Skills、AI 大腦', image = '/img/00-overview-fig1-v.png', article = false, noindex = false } = Astro.props;
+const path = Astro.url.pathname;
+const fullTitle = title === '義平' ? title : `${title}｜義平`;
+const canonical = new URL(path, Astro.site);
+const nav = [
+  { href: '/', label: '首頁' },
+  { href: '/fos/', label: 'FOS 系列' },
+  { href: 'https://github.com/Yippine', label: 'GitHub' },
+];
+---
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(image, Astro.site)} />
+    <meta property="og:locale" content="zh_TW" />
+    <title>{fullTitle}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">義平</a>
+      <nav>
+        {nav.map((n) => (
+          <a href={n.href} aria-current={(n.href === '/' ? path === '/' : path.startsWith(n.href)) ? 'page' : undefined}>{n.label}</a>
+        ))}
+      </nav>
+    </header>
+    <main class="wrap"><slot /></main>
+    <footer class="site-footer wrap">© 義平 · 以 Astro 建置</footer>
+  </body>
+</html>

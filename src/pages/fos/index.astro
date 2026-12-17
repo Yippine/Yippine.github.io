@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import series from '../../data/series.json';
+---
+<Base title="FOS 系列" description="Formula OS 系列文章清單">
+  <h1>Formula OS 系列文章</h1>
+  <p>建議先讀第 0 篇總覽，再依興趣點進各篇。標「撰寫中」的篇章還沒寫完，網址先保留。</p>
+  <ol class="series" start="0">
+    {series.map((s) => (
+      <li class={s.written ? '' : 'pending'}>
+        <a href={`/fos/${s.slug}/`}>{s.title}</a>
+        {!s.written && <span class="badge">撰寫中</span>}
+        <span class="meta">{s.ep === '全部' ? '總覽' : s.ep}{s.time !== '—' ? ` · ${s.time}` : ''}</span>
+      </li>
+    ))}
+  </ol>
+</Base>
