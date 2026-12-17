@@ -115,7 +115,7 @@ Spec 太長，就改用圖；
 
 → 細講：
 
-[Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環](/fos/02-e1-explosion-loop/)（撰寫中）
+[Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環](/fos/02-e1-explosion-loop/)
 
 ## 2　病因只有一個：我一直在「描述」，沒有在「生成」
 
@@ -437,7 +437,7 @@ Hook 是防線，不是本體。
 
 1. [我想要一顆會自己長大的 AI 大腦](/fos/01-e0-ai-core-vision/)（撰寫中）
 
-2. [Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環](/fos/02-e1-explosion-loop/)（撰寫中）
+2. [Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環](/fos/02-e1-explosion-loop/)
 
 3. [從分類到數學：公式成為人和 AI 的終極橋梁](/fos/03-e2-units-and-operators/)（撰寫中）
 
@@ -487,4 +487,4 @@ FOS 不是把 AI 管得更緊，而是讓規則少到 AI 讀得完、多到 Skil
 
 **下一篇**：
 
-[Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環](/fos/02-e1-explosion-loop/)（撰寫中），從頭講第一個坑怎麼踩的。
+[Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環](/fos/02-e1-explosion-loop/)，從頭講第一個坑怎麼踩的。

@@ -4,10 +4,10 @@ export type Lang = 'zh' | 'en';
 
 export const ui = {
   zh: {
-    htmlLang: 'zh-Hant', locale: 'zh_TW', prefix: '', brand: '義平',
-    siteTitle: '義平', desc: '義平的技術筆記：Formula OS、AI Agent Skills、AI 大腦',
+    htmlLang: 'zh-Hant', locale: 'zh_TW', prefix: '', brand: '義平與大 UU',
+    siteTitle: '義平與大 UU', desc: '義平的技術筆記：Formula OS、AI Agent Skills、AI 大腦',
     nav: { home: '首頁', series: 'FOS 系列' }, switchLabel: 'EN', switchTitle: 'Read in English',
-    footer: '© 義平 · 以 Astro 建置', crumb: 'FOS 系列',
+    theme: '切換深淺色', crumb: 'FOS 系列',
     heroKicker: 'Formula OS', heroTitle: '用數學公式養一個不崩的 Skills 生態系',
     heroText: '我是義平。Skills 從 226 個長到 513 個，AI 每次開工要讀的說明反而少了 15%。這裡記錄它是怎麼一個坑一個坑長出來的。',
     readFirst: '從這篇開始讀', series: '看完整系列',
@@ -21,10 +21,10 @@ export const ui = {
     seriesSub: '23 篇，從爆炸循環一路寫到 AI 大腦',
   },
   en: {
-    htmlLang: 'en', locale: 'en_US', prefix: '/en', brand: 'Yippine',
-    siteTitle: 'Yippine', desc: "Yippine's notes on Formula OS, AI agent Skills and building an AI brain",
+    htmlLang: 'en', locale: 'en_US', prefix: '/en', brand: 'Yippine & Big UU',
+    siteTitle: 'Yippine & Big UU', desc: "Yippine's notes on Formula OS, AI agent Skills and building an AI brain",
     nav: { home: 'Home', series: 'FOS series' }, switchLabel: '中文', switchTitle: '切換成中文',
-    footer: '© Yippine · Built with Astro', crumb: 'FOS series',
+    theme: 'Toggle light and dark', crumb: 'FOS series',
     heroKicker: 'Formula OS', heroTitle: 'A Skills ecosystem that doesn’t collapse, grown with math formulas',
     heroText: "I'm Yippine. My Skills grew from 226 to 513, and the AI reads 15% fewer words each time it starts work. These notes trace how it grew, one pitfall at a time.",
     readFirst: 'Start with this one', series: 'See the whole series',
