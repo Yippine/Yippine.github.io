@@ -1,43 +1,50 @@
 ---
 import '../styles/site.css';
 import 'katex/dist/katex.min.css';
-interface Props { title: string; description?: string; image?: string; article?: boolean; noindex?: boolean }
-const { title, description = '義平的技術筆記：Formula OS、AI Agent Skills、AI 大腦', image = '/img/00-overview-fig1-v.png', article = false, noindex = false } = Astro.props;
+import { ui, type Lang } from '../i18n';
+interface Props { title: string; description?: string; image?: string; article?: boolean; noindex?: boolean; lang?: Lang; alt?: string }
+const { lang = 'zh', title, article = false, noindex = false, alt } = Astro.props;
+const t = ui[lang];
+const { description = t.desc, image = lang === 'en' ? '/img/en/00-overview-fig1-v.png' : '/img/00-overview-fig1-v.png' } = Astro.props;
 const path = Astro.url.pathname;
-const fullTitle = title === '義平' ? title : `${title}｜義平`;
+const fullTitle = title === t.siteTitle ? title : `${title}｜${t.brand}`;
 const canonical = new URL(path, Astro.site);
+const home = t.prefix + '/';
 const nav = [
-  { href: '/', label: '首頁' },
-  { href: '/fos/', label: 'FOS 系列' },
+  { href: home, label: t.nav.home, exact: true },
+  { href: `${t.prefix}/fos/`, label: t.nav.series },
   { href: 'https://github.com/Yippine', label: 'GitHub' },
 ];
+const altPath = alt ?? (lang === 'zh' ? '/en/' : '/');
 ---
 <!doctype html>
-<html lang="zh-Hant">
+<html lang={t.htmlLang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang={lang === 'zh' ? 'en' : 'zh-Hant'} href={new URL(altPath, Astro.site)} />
     <meta property="og:type" content={article ? 'article' : 'website'} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={new URL(image, Astro.site)} />
-    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:locale" content={t.locale} />
     <title>{fullTitle}</title>
   </head>
-  <body>
+  <body class={`lang-${lang}`}>
     <header class="site-header">
-      <a class="brand" href="/">義平</a>
+      <a class="brand" href={home}>{t.brand}</a>
       <nav>
         {nav.map((n) => (
-          <a href={n.href} aria-current={(n.href === '/' ? path === '/' : path.startsWith(n.href)) ? 'page' : undefined}>{n.label}</a>
+          <a href={n.href} aria-current={(n.exact ? path === n.href : path.startsWith(n.href)) ? 'page' : undefined}>{n.label}</a>
         ))}
+        <a class="lang-switch" href={altPath} title={t.switchTitle} hreflang={lang === 'zh' ? 'en' : 'zh-Hant'}>{t.switchLabel}</a>
       </nav>
     </header>
     <main class="wrap"><slot /></main>
-    <footer class="site-footer wrap">© 義平 · 以 Astro 建置</footer>
+    <footer class="site-footer wrap">{t.footer}</footer>
   </body>
 </html>

@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import PostPage from '../../../components/PostPage.astro';
+import series from '../../../data/series.en.json';
+// 有正文的出正文；series 裡還沒寫的出占位頁（網址先固定，不給搜尋引擎收錄）
+export async function getStaticPaths() {
+  const posts = await getCollection('fos-en');
+  const done = new Set(posts.map((p) => p.slug));
+  return [
+    ...posts.map((p) => ({ params: { slug: p.slug }, props: { post: p, item: null } })),
+    ...series.filter((s) => !done.has(s.slug)).map((s) => ({ params: { slug: s.slug }, props: { post: null, item: s } })),
+  ];
+}
+const { post, item } = Astro.props;
+---
+<PostPage lang="en" post={post} item={item} />
