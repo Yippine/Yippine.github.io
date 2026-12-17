@@ -1,0 +1,30 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { ui, seriesOf, fosUrl, collectionOf, type Lang } from '../i18n';
+const { lang, post, item } = Astro.props as { lang: Lang; post: any; item: any };
+const t = ui[lang];
+const other: Lang = lang === 'zh' ? 'en' : 'zh';
+const slug = post ? post.slug : item.slug;
+const otherPosts = await getCollection(collectionOf(other) as any);
+const hasOther = otherPosts.some((p: any) => p.slug === slug);
+const alt = hasOther ? fosUrl(other, slug) : fosUrl(other);
+const Content = post ? (await post.render()).Content : null;
+---
+{post ? (
+  <Base title={post.data.title} description={post.data.description} image={post.data.image} article lang={lang} alt={alt}>
+    <article class="post">
+      <p class="crumb"><a href={fosUrl(lang)}>{t.crumb}</a></p>
+      <Content />
+    </article>
+  </Base>
+) : (
+  <Base title={item.title} description={t.pendingDesc} noindex lang={lang} alt={alt}>
+    <article class="post">
+      <p class="crumb"><a href={fosUrl(lang)}>{t.crumb}</a></p>
+      <h1>{item.title}</h1>
+      <p><span class="badge">{t.pending}</span></p>
+      <p>{t.pendingBody}<a href={fosUrl(lang, '00-overview')}>{t.pendingLink}</a>{t.pendingTail}</p>
+    </article>
+  </Base>
+)}

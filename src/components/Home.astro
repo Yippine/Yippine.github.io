@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { ui, seriesOf, fosUrl, VIDEO_URL, type Lang } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const series = seriesOf(lang);
+const written = series.filter((s) => s.written);
+const first = series[0];
+const fig = lang === 'en' ? '/img/en/00-overview-fig1-v.png' : '/img/00-overview-fig1-v.png';
+---
+<Base title={t.siteTitle} lang={lang} alt={lang === 'zh' ? '/en/' : '/'}>
+  <section class="hero2">
+    <div class="hero2-text">
+      <p class="kicker">{t.heroKicker}</p>
+      <h1>{t.heroTitle}</h1>
+      <p class="lead">{t.heroText}</p>
+      <div class="stats">
+        <div><b>{t.statSkillsV}</b><span>{t.statSkills}</span></div>
+        <div><b>{t.statWordsV}</b><span>{t.statWords}</span></div>
+      </div>
+      <p class="cta">
+        <a class="btn" href={fosUrl(lang, first.slug)}>{t.readFirst} →</a>
+        <a class="btn ghost" href={VIDEO_URL} rel="noopener">{t.video}</a>
+      </p>
+    </div>
+    <a class="hero2-fig" href={fosUrl(lang, first.slug)} aria-label={first.title}>
+      <img src={fig} alt={first.title} width="480" height="658" />
+    </a>
+  </section>
+  <section>
+    <h2 class="plain">{t.latest}</h2>
+    <ul class="cards">
+      {written.map((s) => (
+        <li><a href={fosUrl(lang, s.slug)}>
+          <span class="meta">{s.n === 0 ? t.overview : t.nth(s.n)}</span>
+          <strong>{s.title}</strong>
+        </a></li>
+      ))}
+    </ul>
+    <p class="more"><a href={fosUrl(lang)}>{t.series} · {t.seriesSub} →</a></p>
+  </section>
+</Base>
