@@ -97,7 +97,7 @@ There are ten thousand situations, so the Prompt has to cover ten thousand sente
 
 I first tried classifying every scenario with five labels (who, what, to what, how, when).
 
-Fifteen lines of definitions covered all 20 scenarios.
+It looked perfect: just fifteen lines of definitions, and every scenario fit.
 
 But I soon asked myself: how is this different from 5W or SWOT?
 
@@ -391,7 +391,7 @@ Arranged in the order FOS evolved; ones not yet written keep a placeholder link,
 
 22. [When Quota Is Tight, One Package for Three AI Vendors](/en/fos/22-e17-multi-host/) (in progress)
 
-The concept cards behind every post live in the [concept card index](/cards/) (Chinese for now): how each approach was born, its limits, its boundaries, and why the next one replaced it.
+The concept cards behind every post live in the [concept card index](/en/cards/): how each approach was born, its limits, its boundaries, and why the next one replaced it.
 
 The collection keeps growing with every post.
 

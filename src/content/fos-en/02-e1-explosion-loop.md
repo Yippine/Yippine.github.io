@@ -444,7 +444,7 @@ Writing a good Spec lets you hit this dilemma a little later, but it doesn't mak
 
 If you're also using Specs to guide AI coding, leave a comment and tell me: at what page did your Spec stop matching your code?
 
-If you want the details of each stop (how it came about, its upper and lower limits, its boundaries, and why the next stop replaced it), see the [concept card index (Chinese)](/cards/).
+If you want the details of each stop (how it came about, its upper and lower limits, its boundaries, and why the next stop replaced it), see the [concept card index](/en/cards/).
 
 **Next**: From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI (in progress), on how I moved from "describing" to "formulas."
 

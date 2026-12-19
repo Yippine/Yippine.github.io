@@ -13,7 +13,8 @@ const canonical = new URL(path, Astro.site);
 const home = t.prefix + '/';
 const nav = [
   { href: home, label: t.nav.home, exact: true, wide: true },
-  { href: `${t.prefix}/fos/`, label: t.nav.series },
+  { href: `${t.prefix}/fos/`, label: t.nav.short },
+  { href: `${t.prefix}/cards/`, label: t.nav.cards },
   { href: 'https://github.com/Yippine', label: 'GitHub', wide: true },
 ];
 const altPath = alt ?? (lang === 'zh' ? '/en/' : '/');

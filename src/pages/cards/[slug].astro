@@ -7,10 +7,11 @@ export async function getStaticPaths() {
 }
 const { card } = Astro.props;
 const { Content } = await card.render();
+const en = (await getCollection('cards-en')).some((c) => c.slug === card.slug);
 ---
-<Base title={card.data.title}>
-  <article class="post cards">
-    <p class="crumb"><a href="/cards/">← 概念卡總表</a></p>
+<Base title={card.data.title} alt={en ? `/en/cards/${card.slug}/` : '/en/cards/'}>
+  <article class="post card-page">
+    <a class="crumb" href="/cards/">概念卡總表</a>
     <Content />
   </article>
 </Base>

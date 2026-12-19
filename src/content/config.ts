@@ -11,4 +11,5 @@ export const collections = {
   fos: defineCollection({ type: 'content', schema }),
   'fos-en': defineCollection({ type: 'content', schema }),
   cards: defineCollection({ type: 'content', schema: z.object({ title: z.string() }) }),
+  'cards-en': defineCollection({ type: 'content', schema: z.object({ title: z.string() }) }),
 };

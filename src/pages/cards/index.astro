@@ -4,6 +4,6 @@ import Base from '../../layouts/Base.astro';
 const entry = await getEntry('cards', 'index');
 const { Content } = await entry.render();
 ---
-<Base title="概念卡總表">
-  <article class="post cards"><Content /></article>
+<Base title="概念卡總表" alt="/en/cards/">
+  <article class="post card-page"><Content /></article>
 </Base>

@@ -1,0 +1,9 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+const entry = await getEntry('cards-en', 'index');
+const { Content } = await entry.render();
+---
+<Base lang="en" title="Concept cards" alt="/cards/">
+  <article class="post card-page"><Content /></article>
+</Base>

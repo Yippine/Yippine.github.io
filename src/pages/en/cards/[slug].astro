@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+export async function getStaticPaths() {
+  const cards = (await getCollection('cards-en')).filter((c) => c.slug !== 'index');
+  return cards.map((c) => ({ params: { slug: c.slug }, props: { card: c } }));
+}
+const { card } = Astro.props;
+const { Content } = await card.render();
+---
+<Base lang="en" title={card.data.title} alt={`/cards/${card.slug}/`}>
+  <article class="post card-page">
+    <a class="crumb" href="/en/cards/">Concept cards</a>
+    <Content />
+  </article>
+</Base>
