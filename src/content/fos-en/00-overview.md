@@ -49,7 +49,7 @@ I went through four styles, and each switch happened because the previous one co
 | Stage | How it's written | Why I moved to it | Where it eventually broke |
 |---|---|---|---|
 | ① Prompt | Give instructions directly in plain conversation | Fastest; adjust as you talk | Definitions live only in the chat and vanish when the window closes; once the request gets long, the AI starts dropping things |
-| ② Spec | Write a Spec (Specification document), mostly in Markdown at the time | Turn definitions from the chat into documents that humans review first and the AI follows | Code and Spec are two things to maintain; 10 features means thousands of pages, and the two sides never line up |
+| ② Spec | Write a Spec (Specification document), mostly in Markdown at the time | Turn definitions from the chat into documents that humans review first and the AI follows | Code and Spec are two things to maintain; 10 features means over ten thousand pages, and the two sides never line up |
 | ③ Diagrams | Draw flowcharts and architecture diagrams in Mermaid | Easier to grasp than text; one diagram replaces a page of Spec | More detail means more diagrams, and the diagrams themselves become a system to manage |
 | ④ Contract | Write a Contract: a requirements agreement for machines, with preconditions and postconditions | Machines can verify it automatically; the most precise | You have to track which code maps to which contract, and the tracking system becomes a huge project of its own |
 
@@ -87,7 +87,7 @@ Today's models are much stronger, and the Harness (the tooling wrapped around a 
 
 But if all you have is a powerful model and you haven't understood the underlying logic, then as the system keeps growing, one day you'll still hit it.
 
-→ Deep dive: [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/) (in progress)
+→ Deep dive: [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/)
 
 ## 2　There's Only One Cause: I Kept "Describing" Instead of "Generating"
 
@@ -349,7 +349,7 @@ Arranged in the order FOS evolved; ones not yet written keep a placeholder link,
 
 1. [I Want an AI Brain That Grows Itself](/en/fos/01-e0-ai-core-vision/) (in progress)
 
-2. [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/) (in progress)
+2. [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/)
 
 3. [From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI](/en/fos/03-e2-units-and-operators/) (in progress)
 
@@ -399,4 +399,4 @@ Conclusion: FOS doesn't manage the AI more tightly; it makes the rules few enoug
 
 If you're also growing your own Skills, leave a comment and tell me which step you're stuck on.
 
-**Next**: [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/) (in progress), which starts from the beginning and tells how I stepped into the first pitfall.
+**Next**: [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/), which starts from the beginning and tells how I stepped into the first pitfall.
