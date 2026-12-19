@@ -1,8 +1,8 @@
 ---
-// YouTube 嵌入（隱私模式＋點了才載入）。影片 id 寫在 src/data/video.json；空字串＝尚未公開，整塊不顯示
+// YouTube 嵌入（隱私模式＋點了才載入）。影片 id 寫在 src/data/video.json：id＝總覽影片，posts[slug]＝各篇文章頂部影片；空字串＝尚未公開，整塊不顯示
 import video from '../data/video.json';
-const { title = 'FOS Overview' } = Astro.props;
-const id = video.id;
+const { title = 'FOS Overview', slug } = Astro.props;
+const id = slug ? ((video as any).posts?.[slug] ?? '') : video.id;
 ---
 {id && (
   <div class="video">

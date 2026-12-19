@@ -16,7 +16,7 @@ const Content = post ? (await post.render()).Content : null;
   <Base title={post.data.title} description={post.data.description} image={post.data.image} article lang={lang} alt={alt}>
     <article class="post">
       <a class="crumb" href={fosUrl(lang)}>{t.crumb}</a>
-      {slug === '00-overview' && <Video title={post.data.title} />}
+      {slug === '00-overview' ? <Video title={post.data.title} /> : <Video title={post.data.title} slug={slug} />}
       <Content />
     </article>
   </Base>
