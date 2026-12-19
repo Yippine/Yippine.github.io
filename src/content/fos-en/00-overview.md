@@ -276,6 +276,8 @@ Unlike notes, which are just kept for reference, and unlike a Skill, which write
 
 So on December 8, 2026, I had 102 AI working windows open on one machine: 55 were independent main conversations, and 47 were the subagents they dispatched.
 
+The other number is how many were open at once: on the morning of October 30, 2026, my original development machine had 118 AI working windows open at the same time (not counting subagents). 106 of them were finished but never closed, which is why I later added a schedule that clears idle windows every day.
+
 > **How is this different from just launching a bunch of subagents?** Multi-agent features like Claude Code's Subagents and Dynamic Workflows are helpers that one conversation temporarily sends off to run errands and takes back when done.
 >
 > Here, every main conversation is a full AI window: each is bound to its own task, its entire conversation is archived and can be flipped through at any time, the discussion window uses a cheap model and the development window uses the strongest one, and I only need to talk to the hub.
