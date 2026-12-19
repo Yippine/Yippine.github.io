@@ -34,6 +34,9 @@ const altPath = alt ?? (lang === 'zh' ? '/en/' : '/');
     <meta property="og:image" content={new URL(image, Astro.site)} />
     <meta property="og:locale" content={t.locale} />
     <title>{fullTitle}</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script is:inline>
       // 深淺色：先用讀者按過的選擇，沒按過就跟系統；放 head 免得載入時閃一下
       (() => {

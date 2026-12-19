@@ -391,6 +391,10 @@ Arranged in the order FOS evolved; ones not yet written keep a placeholder link,
 
 22. [When Quota Is Tight, One Package for Three AI Vendors](/en/fos/22-e17-multi-host/) (in progress)
 
+The concept cards behind every post live in the [concept card index](/cards/) (Chinese for now): how each approach was born, its limits, its boundaries, and why the next one replaced it.
+
+The collection keeps growing with every post.
+
 Conclusion: FOS doesn't manage the AI more tightly; it makes the rules few enough for the AI to finish reading, yet enough for Skills to keep growing.
 
 If you're also growing your own Skills, leave a comment and tell me which step you're stuck on.
