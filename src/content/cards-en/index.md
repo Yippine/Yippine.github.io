@@ -3,7 +3,7 @@ title: "Concept card index: how each approach was born, where its limits are, an
 ---
 # Concept card index
 
-This is the site-wide concept card library, organized by concept rather than by article: each time I write an article, the concept cards it uses are merged in, so the collection keeps growing.
+This is the site-wide concept card library: each time I write an article, the concept cards it uses are merged in, so the collection keeps growing.
 
 The main articles tell the story, and the cards hold the details: each card records how one approach was born, what it was for, its upper and lower limits, its boundary, and why the next card replaced it.
 
@@ -11,7 +11,9 @@ The Source column lists only public sources that readers can look up; "Author's 
 
 ## FOS evolution: from one-sentence delivery to formulas (13 cards)
 
-Read in order, these cards trace the route FOS took from "one-sentence delivery" to "formula is DNA", from [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/).
+Read in order, these cards trace the route FOS took from "one-sentence delivery" to "formula is DNA".
+
+The full story of this route is told in [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/).
 
 | Order | Concept card | In one sentence | Why it led to the next card |
 |---|---|---|---|
