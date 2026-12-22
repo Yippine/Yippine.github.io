@@ -155,7 +155,7 @@ $$
 
 → 細講：
 
-[從分類到數學：公式成為人和 AI 的終極橋梁](/fos/03-e2-units-and-operators/)（撰寫中）
+[從分類到數學：公式成為人和 AI 的終極橋梁](/fos/03-e2-units-and-operators/)
 
 ## 3　公式要像 DNA，只記怎麼長，不記長成什麼
 
@@ -443,7 +443,7 @@ Hook 是防線，不是本體。
 
 2. [Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環](/fos/02-e1-explosion-loop/)
 
-3. [從分類到數學：公式成為人和 AI 的終極橋梁](/fos/03-e2-units-and-operators/)（撰寫中）
+3. [從分類到數學：公式成為人和 AI 的終極橋梁](/fos/03-e2-units-and-operators/)
 
 4. [從 npm 到一行安裝的 Claude Code Plugins](/fos/04-e4-claude-code-plugin/)（撰寫中）
 

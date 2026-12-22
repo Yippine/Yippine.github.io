@@ -17,7 +17,7 @@ cards:
 
 # Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding
 
-← Previous (in progress) | [Series overview](/en/fos/00-overview/) | Next → (in progress)
+← Previous (in progress) | [Series overview](/en/fos/00-overview/) | [Next →](/en/fos/03-e2-units-and-operators/)
 
 > **Prologue**: I stepped into every pitfall in this article, one by one, between early 2025 and September 2025.
 >
@@ -453,8 +453,8 @@ Writing a good Spec lets you hit this dilemma a little later, but it doesn't mak
 
 If you're also using Specs to guide AI coding, leave a comment and tell me: at what page did your Spec stop matching your code?
 
-**Next**: From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI (in progress), on how I moved from "describing" to "formulas."
+**Next**: [From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI](/en/fos/03-e2-units-and-operators/), on how I moved from "describing" to "formulas."
 
 ---
 
-← Previous (in progress) | [Series overview](/en/fos/00-overview/) | Next → (in progress)
+← Previous (in progress) | [Series overview](/en/fos/00-overview/) | [Next →](/en/fos/03-e2-units-and-operators/)

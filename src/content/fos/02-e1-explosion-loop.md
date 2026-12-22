@@ -17,7 +17,7 @@ cards:
 
 # Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環
 
-← 上一篇（撰寫中）｜[系列總覽](/fos/00-overview/)｜下一篇 →（撰寫中）
+← 上一篇（撰寫中）｜[系列總覽](/fos/00-overview/)｜[下一篇 →](/fos/03-e2-units-and-operators/)
 
 > **楔子**：
 >
@@ -555,4 +555,4 @@ Spec 寫得好，能讓你晚一點進這個圈，但沒有讓這個圈消失。
 
 ---
 
-← 上一篇（撰寫中）｜[系列總覽](/fos/00-overview/)｜下一篇 →（撰寫中）
+← 上一篇（撰寫中）｜[系列總覽](/fos/00-overview/)｜[下一篇 →](/fos/03-e2-units-and-operators/)

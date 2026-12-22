@@ -115,7 +115,7 @@ $$\text{create concept card} = \text{find its place} \to \text{create} \to \text
 
 To change the behavior, change that one line; no need to rewrite the whole Spec.
 
-→ Deep dive: [From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI](/en/fos/03-e2-units-and-operators/) (in progress)
+→ Deep dive: [From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI](/en/fos/03-e2-units-and-operators/)
 
 ## 3　A Formula Should Be Like DNA: Record How to Grow, Not What It Grows Into
 
@@ -349,7 +349,7 @@ Arranged in the order FOS evolved; ones not yet written keep a placeholder link,
 
 2. [Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding](/en/fos/02-e1-explosion-loop/)
 
-3. [From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI](/en/fos/03-e2-units-and-operators/) (in progress)
+3. [From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI](/en/fos/03-e2-units-and-operators/)
 
 4. [From npm to One-Line Install: Claude Code Plugins](/en/fos/04-e4-claude-code-plugin/) (in progress)
 
