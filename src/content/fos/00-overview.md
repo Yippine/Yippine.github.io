@@ -210,9 +210,7 @@ Claude Code 這一類工具已經做得到的事，不自己另造。
 
 → 細講：
 
-- [公式是 DNA，不是百科全書](/fos/07-e6-formula-as-dna/)（撰寫中）
-
-- [不自己造輪子：從 MCP Server 改成純 Prompt 子代理](/fos/04-e3-prompt-subagent/)（撰寫中）
+- [公式是 DNA，不是百科全書](/fos/06-e6-formula-as-dna/)（撰寫中）
 
 ## 4　名字就是說明書：Skills 多一倍，字反而少
 
@@ -254,9 +252,9 @@ FOS 的解法是**命名文法**：
 
 → 細講：
 
-- [201 個 Skills 要不要分類管理？](/fos/09-e8-flat-skills/)（撰寫中）
+- [201 個 Skills 要不要分類管理？](/fos/08-e8-flat-skills/)（撰寫中）
 
-- [刪掉 88 個 Skills 說明，AI 照樣能選對](/fos/10-e9-no-description/)（撰寫中）
+- [刪掉 88 個 Skills 說明，AI 照樣能選對](/fos/09-e9-no-description/)（撰寫中）
 
 ## 5　缺什麼自己補，規則只准越寫越少
 
@@ -294,11 +292,11 @@ AI 想用某個能力，卻推導不出對應的 Skill，那就是**缺口**，�
 
 → 細講：
 
-- [Skills 多了誰來管：推薦引擎與自管理](/fos/11-e10-recommend-engine/)（撰寫中）
+- [Skills 多了誰來管：推薦引擎與自管理](/fos/10-e10-recommend-engine/)（撰寫中）
 
-- [精煉與補全：規則只減不增](/fos/20-e16-refine-complete/)（撰寫中）
+- [精煉與補全：規則只減不增](/fos/19-e16-refine-complete/)（撰寫中）
 
-- [只要四層，每個 Skills 都用同一張表看懂](/fos/21-e18-drap/)（撰寫中）
+- [只要四層，每個 Skills 都用同一張表看懂](/fos/20-e18-drap/)（撰寫中）
 
 ## 6　AI 會漏，所以高風險的事交給程式擋
 
@@ -326,7 +324,7 @@ Hook 是防線，不是本體。
 
 → 細講：
 
-[AI 會漏，程式不會：Hook 規則閘](/fos/08-e7-hooks/)（撰寫中）
+[AI 會漏，程式不會：Hook 規則閘](/fos/07-e7-hooks/)（撰寫中）
 
 ## 7　一個人，一天指揮上百個 AI 視窗
 
@@ -378,11 +376,11 @@ Hook 是防線，不是本體。
 
 → 細講：
 
-- [一個人指揮一百個 AI 視窗：討論端與開發端](/fos/13-e12-session-bus/)（撰寫中）
+- [一個人指揮一百個 AI 視窗：討論端與開發端](/fos/12-e12-session-bus/)（撰寫中）
 
-- [只跟一個中心說話：一句話派出十個 AI 視窗](/fos/16-e14-hub/)（撰寫中）
+- [只跟一個中心說話：一句話派出十個 AI 視窗](/fos/15-e14-hub/)（撰寫中）
 
-- [帳本決定行為：決策、模型與偏好](/fos/18-e15-ledgers/)（撰寫中）
+- [帳本決定行為：決策、模型與偏好](/fos/17-e15-ledgers/)（撰寫中）
 
 ## 8　這一切是為了打造一顆 AI 大腦
 
@@ -408,7 +406,7 @@ Hook 是防線，不是本體。
 
 - [我想要一顆會自己長大的 AI 大腦](/fos/01-e0-ai-core-vision/)（撰寫中）
 
-- [給 AI 記憶、情緒和心跳](/fos/12-e11-memory-emotion-heartbeat/)（撰寫中）
+- [給 AI 記憶、情緒和心跳](/fos/11-e11-memory-emotion-heartbeat/)（撰寫中）
 
 ---
 
@@ -447,43 +445,41 @@ Hook 是防線，不是本體。
 
 3. [從分類到數學：公式成為人和 AI 的終極橋梁](/fos/03-e2-units-and-operators/)（撰寫中）
 
-4. [不自己造輪子：從 MCP Server 改成純 Prompt 子代理](/fos/04-e3-prompt-subagent/)（撰寫中）
+4. [從 npm 到一行安裝的 Claude Code Plugins](/fos/04-e4-claude-code-plugin/)（撰寫中）
 
-5. [從 npm 到一行安裝的 Claude Code Plugins](/fos/05-e4-claude-code-plugin/)（撰寫中）
+5. [被動框架變主動大腦：匯回你的 AI 大腦](/fos/05-e5-back-to-ai-core/)（撰寫中）
 
-6. [被動框架變主動大腦：匯回你的 AI 大腦](/fos/06-e5-back-to-ai-core/)（撰寫中）
+6. [公式是 DNA，不是百科全書](/fos/06-e6-formula-as-dna/)（撰寫中）
 
-7. [公式是 DNA，不是百科全書](/fos/07-e6-formula-as-dna/)（撰寫中）
+7. [AI 會漏，程式不會：Hook 規則閘](/fos/07-e7-hooks/)（撰寫中）
 
-8. [AI 會漏，程式不會：Hook 規則閘](/fos/08-e7-hooks/)（撰寫中）
+8. [201 個 Skills 要不要分類管理？](/fos/08-e8-flat-skills/)（撰寫中）
 
-9. [201 個 Skills 要不要分類管理？](/fos/09-e8-flat-skills/)（撰寫中）
+9. [刪掉 88 個 Skills 說明，AI 照樣能選對](/fos/09-e9-no-description/)（撰寫中）
 
-10. [刪掉 88 個 Skills 說明，AI 照樣能選對](/fos/10-e9-no-description/)（撰寫中）
+10. [Skills 多了誰來管：推薦引擎與自管理](/fos/10-e10-recommend-engine/)（撰寫中）
 
-11. [Skills 多了誰來管：推薦引擎與自管理](/fos/11-e10-recommend-engine/)（撰寫中）
+11. [給 AI 記憶、情緒和心跳](/fos/11-e11-memory-emotion-heartbeat/)（撰寫中）
 
-12. [給 AI 記憶、情緒和心跳](/fos/12-e11-memory-emotion-heartbeat/)（撰寫中）
+12. [一個人指揮一百個 AI 視窗：討論端與開發端](/fos/12-e12-session-bus/)（撰寫中）
 
-13. [一個人指揮一百個 AI 視窗：討論端與開發端](/fos/13-e12-session-bus/)（撰寫中）
+13. [同一套規矩，正式機和開發機不同強度](/fos/13-e19-prod-mode/)（撰寫中）
 
-14. [同一套規矩，正式機和開發機不同強度](/fos/14-e19-prod-mode/)（撰寫中）
+14. [把個資搬出筆記，FOS 才能開源](/fos/14-e13-separate-data/)（撰寫中）
 
-15. [把個資搬出筆記，FOS 才能開源](/fos/15-e13-separate-data/)（撰寫中）
+15. [只跟一個中心說話：一句話派出十個 AI 視窗](/fos/15-e14-hub/)（撰寫中）
 
-16. [只跟一個中心說話：一句話派出十個 AI 視窗](/fos/16-e14-hub/)（撰寫中）
+16. [中心端不寫程式：接管三階段](/fos/16-e20-hub-takeover/)（撰寫中）
 
-17. [中心端不寫程式：接管三階段](/fos/17-e20-hub-takeover/)（撰寫中）
+17. [帳本決定行為：決策、模型與偏好](/fos/17-e15-ledgers/)（撰寫中）
 
-18. [帳本決定行為：決策、模型與偏好](/fos/18-e15-ledgers/)（撰寫中）
+18. [當 AI 中心開始有自己的人格和帳本](/fos/18-e21-hub-persona/)（撰寫中）
 
-19. [當 AI 中心開始有自己的人格和帳本](/fos/19-e21-hub-persona/)（撰寫中）
+19. [精煉與補全：規則只減不增](/fos/19-e16-refine-complete/)（撰寫中）
 
-20. [精煉與補全：規則只減不增](/fos/20-e16-refine-complete/)（撰寫中）
+20. [只要四層，每個 Skills 都用同一張表看懂](/fos/20-e18-drap/)（撰寫中）
 
-21. [只要四層，每個 Skills 都用同一張表看懂](/fos/21-e18-drap/)（撰寫中）
-
-22. [額度吃緊時，同一包給三家 AI 用](/fos/22-e17-multi-host/)（撰寫中）
+21. [額度吃緊時，同一包給三家 AI 用](/fos/21-e17-multi-host/)（撰寫中）
 
 每篇文章用到的概念卡，都收在 [概念卡總表](/cards/)：
 

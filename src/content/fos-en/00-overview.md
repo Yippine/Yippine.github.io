@@ -160,9 +160,7 @@ One set of formulas can serve different vendors' models, be reviewed by humans, 
 
 → Deep dive:
 
-- [Formulas Are DNA, Not an Encyclopedia](/en/fos/07-e6-formula-as-dna/) (in progress)
-
-- [Don't Reinvent the Wheel: From an MCP Server to a Pure-Prompt Subagent](/en/fos/04-e3-prompt-subagent/) (in progress)
+- [Formulas Are DNA, Not an Encyclopedia](/en/fos/06-e6-formula-as-dna/) (in progress)
 
 ## 4　The Name Is the Manual: Twice as Many Skills, Fewer Words
 
@@ -194,9 +192,9 @@ A note on how these are counted: of the 513 Skills in December 2026, 88 are only
 
 → Deep dive:
 
-- [Should 201 Skills Be Managed by Category?](/en/fos/09-e8-flat-skills/) (in progress)
+- [Should 201 Skills Be Managed by Category?](/en/fos/08-e8-flat-skills/) (in progress)
 
-- [I Deleted the Descriptions of 88 Skills, and the AI Still Chose Correctly](/en/fos/10-e9-no-description/) (in progress)
+- [I Deleted the Descriptions of 88 Skills, and the AI Still Chose Correctly](/en/fos/09-e9-no-description/) (in progress)
 
 ## 5　Fill Gaps on Its Own, and Rules Only Get Shorter
 
@@ -226,11 +224,11 @@ Figure 3: The two sides oppose each other like the generator and discriminator i
 
 → Deep dive:
 
-- [Who Manages Skills Once There Are Many: The Recommendation Engine and Self-Management](/en/fos/11-e10-recommend-engine/) (in progress)
+- [Who Manages Skills Once There Are Many: The Recommendation Engine and Self-Management](/en/fos/10-e10-recommend-engine/) (in progress)
 
-- [Refine and Complete: Rules Only Shrink, Never Grow](/en/fos/20-e16-refine-complete/) (in progress)
+- [Refine and Complete: Rules Only Shrink, Never Grow](/en/fos/19-e16-refine-complete/) (in progress)
 
-- [Just Four Layers: Every Skill Understood Through the Same Table](/en/fos/21-e18-drap/) (in progress)
+- [Just Four Layers: Every Skill Understood Through the Same Table](/en/fos/20-e18-drap/) (in progress)
 
 ## 6　The AI Slips, So High-Risk Things Are Blocked by Code
 
@@ -252,7 +250,7 @@ Math formulas let the system grow big; rule gates keep it from going wrong.
 
 The order can't be reversed: Hooks are a line of defense, not the core.
 
-→ Deep dive: [The AI Slips, Code Doesn't: Hooks as Rule Gates](/en/fos/08-e7-hooks/) (in progress)
+→ Deep dive: [The AI Slips, Code Doesn't: Hooks as Rule Gates](/en/fos/07-e7-hooks/) (in progress)
 
 ## 7　One Person Directing Over a Hundred AI Windows a Day
 
@@ -288,11 +286,11 @@ The whole system is huge and complicated, and I'll fill it in bit by bit.
 
 → Deep dive:
 
-- [One Person Directing a Hundred AI Windows: Discussion and Development Windows](/en/fos/13-e12-session-bus/) (in progress)
+- [One Person Directing a Hundred AI Windows: Discussion and Development Windows](/en/fos/12-e12-session-bus/) (in progress)
 
-- [Talking to Just One Hub: One Sentence Dispatches Ten AI Windows](/en/fos/16-e14-hub/) (in progress)
+- [Talking to Just One Hub: One Sentence Dispatches Ten AI Windows](/en/fos/15-e14-hub/) (in progress)
 
-- [Ledgers Decide Behavior: Decisions, Models, and Preferences](/en/fos/18-e15-ledgers/) (in progress)
+- [Ledgers Decide Behavior: Decisions, Models, and Preferences](/en/fos/17-e15-ledgers/) (in progress)
 
 ## 8　All This Is to Build an AI Brain
 
@@ -316,7 +314,7 @@ Figure 6: The same loop keeps turning, with memory, emotion, and heartbeat stack
 
 - [I Want an AI Brain That Grows Itself](/en/fos/01-e0-ai-core-vision/) (in progress)
 
-- [Giving AI Memory, Emotion, and a Heartbeat](/en/fos/12-e11-memory-emotion-heartbeat/) (in progress)
+- [Giving AI Memory, Emotion, and a Heartbeat](/en/fos/11-e11-memory-emotion-heartbeat/) (in progress)
 
 ---
 
@@ -353,43 +351,41 @@ Arranged in the order FOS evolved; ones not yet written keep a placeholder link,
 
 3. [From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI](/en/fos/03-e2-units-and-operators/) (in progress)
 
-4. [Don't Reinvent the Wheel: From an MCP Server to a Pure-Prompt Subagent](/en/fos/04-e3-prompt-subagent/) (in progress)
+4. [From npm to One-Line Install: Claude Code Plugins](/en/fos/04-e4-claude-code-plugin/) (in progress)
 
-5. [From npm to One-Line Install: Claude Code Plugins](/en/fos/05-e4-claude-code-plugin/) (in progress)
+5. [From Passive Framework to Active Brain: Merging Back into Your AI Brain](/en/fos/05-e5-back-to-ai-core/) (in progress)
 
-6. [From Passive Framework to Active Brain: Merging Back into Your AI Brain](/en/fos/06-e5-back-to-ai-core/) (in progress)
+6. [Formulas Are DNA, Not an Encyclopedia](/en/fos/06-e6-formula-as-dna/) (in progress)
 
-7. [Formulas Are DNA, Not an Encyclopedia](/en/fos/07-e6-formula-as-dna/) (in progress)
+7. [The AI Slips, Code Doesn't: Hooks as Rule Gates](/en/fos/07-e7-hooks/) (in progress)
 
-8. [The AI Slips, Code Doesn't: Hooks as Rule Gates](/en/fos/08-e7-hooks/) (in progress)
+8. [Should 201 Skills Be Managed by Category?](/en/fos/08-e8-flat-skills/) (in progress)
 
-9. [Should 201 Skills Be Managed by Category?](/en/fos/09-e8-flat-skills/) (in progress)
+9. [I Deleted the Descriptions of 88 Skills, and the AI Still Chose Correctly](/en/fos/09-e9-no-description/) (in progress)
 
-10. [I Deleted the Descriptions of 88 Skills, and the AI Still Chose Correctly](/en/fos/10-e9-no-description/) (in progress)
+10. [Who Manages Skills Once There Are Many: The Recommendation Engine and Self-Management](/en/fos/10-e10-recommend-engine/) (in progress)
 
-11. [Who Manages Skills Once There Are Many: The Recommendation Engine and Self-Management](/en/fos/11-e10-recommend-engine/) (in progress)
+11. [Giving AI Memory, Emotion, and a Heartbeat](/en/fos/11-e11-memory-emotion-heartbeat/) (in progress)
 
-12. [Giving AI Memory, Emotion, and a Heartbeat](/en/fos/12-e11-memory-emotion-heartbeat/) (in progress)
+12. [One Person Directing a Hundred AI Windows: Discussion and Development Windows](/en/fos/12-e12-session-bus/) (in progress)
 
-13. [One Person Directing a Hundred AI Windows: Discussion and Development Windows](/en/fos/13-e12-session-bus/) (in progress)
+13. [The Same Rules, Different Strictness for Production and Development Machines](/en/fos/13-e19-prod-mode/) (in progress)
 
-14. [The Same Rules, Different Strictness for Production and Development Machines](/en/fos/14-e19-prod-mode/) (in progress)
+14. [Moving Personal Data Out of Notes So FOS Can Be Open-Sourced](/en/fos/14-e13-separate-data/) (in progress)
 
-15. [Moving Personal Data Out of Notes So FOS Can Be Open-Sourced](/en/fos/15-e13-separate-data/) (in progress)
+15. [Talking to Just One Hub: One Sentence Dispatches Ten AI Windows](/en/fos/15-e14-hub/) (in progress)
 
-16. [Talking to Just One Hub: One Sentence Dispatches Ten AI Windows](/en/fos/16-e14-hub/) (in progress)
+16. [The Hub Doesn't Write Code: Three Stages of Takeover](/en/fos/16-e20-hub-takeover/) (in progress)
 
-17. [The Hub Doesn't Write Code: Three Stages of Takeover](/en/fos/17-e20-hub-takeover/) (in progress)
+17. [Ledgers Decide Behavior: Decisions, Models, and Preferences](/en/fos/17-e15-ledgers/) (in progress)
 
-18. [Ledgers Decide Behavior: Decisions, Models, and Preferences](/en/fos/18-e15-ledgers/) (in progress)
+18. [When an AI Hub Starts Having Its Own Persona and Ledgers](/en/fos/18-e21-hub-persona/) (in progress)
 
-19. [When an AI Hub Starts Having Its Own Persona and Ledgers](/en/fos/19-e21-hub-persona/) (in progress)
+19. [Refine and Complete: Rules Only Shrink, Never Grow](/en/fos/19-e16-refine-complete/) (in progress)
 
-20. [Refine and Complete: Rules Only Shrink, Never Grow](/en/fos/20-e16-refine-complete/) (in progress)
+20. [Just Four Layers: Every Skill Understood Through the Same Table](/en/fos/20-e18-drap/) (in progress)
 
-21. [Just Four Layers: Every Skill Understood Through the Same Table](/en/fos/21-e18-drap/) (in progress)
-
-22. [When Quota Is Tight, One Package for Three AI Vendors](/en/fos/22-e17-multi-host/) (in progress)
+21. [When Quota Is Tight, One Package for Three AI Vendors](/en/fos/21-e17-multi-host/) (in progress)
 
 The concept cards behind every post live in the [concept card index](/en/cards/): how each approach was born, its limits, its boundaries, and why the next one replaced it.
 
