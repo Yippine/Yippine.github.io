@@ -1,10 +1,13 @@
 // 概念卡頁：把「欄｜內容｜出處」三欄表格改成一欄一塊，閱讀體驗比照總覽文
+// 冒號：有粗體小標的長文格（完整內容）照文章的排版——中文遇冒號換行，英文只在粗體小標後換行；其他短欄位不換，免得一行被拆成兩行
 // 每列 → <section class="card-row">：欄名（小標）→ 內容（一句一段，像 text-to-readable 的輸出）→ 出處（灰色小字，分號處換行）
 // 只處理 content/cards*/card-*.md 裡表頭第一格是「欄」或「Field」的表格；卡庫總表（index.md）不動
 import { visit } from 'unist-util-visit';
 
 const ZH_END = /([。！？；])/; // 中文句尾：切開後標點留在前一句
-const EN_END = /(?<=[.!?;])\s+(?=[A-Z0-9"“(\[*])/; // 英文句尾：標點後空白，下一句大寫開頭
+const EN_END = /(?<=[.!?;])\s+(?=[A-Z0-9"“(\[*→])/; // 英文句尾：標點後空白，下一句大寫開頭
+const ZH_COLON = /([。！？；：])/;
+const EN_LABEL = /^:\s+/; // 英文粗體小標後的冒號
 const GAP = /\u3000+/; // 全形空格＝原稿裡「完整內容」各小段的分隔
 
 function cellText(node) {
@@ -15,6 +18,8 @@ function cellText(node) {
 // 把一格的行內節點切成多段：遇到句尾標點或全形空格就收一段
 function splitSentences(children, en) {
   const paras = [];
+  const long = children.some((n) => n.tagName === 'strong'); // 有粗體小標＝多段長文
+  const zhEnd = long ? ZH_COLON : ZH_END;
   let cur = [];
   const flush = () => {
     const trimmed = cur.filter((n) => !(n.type === 'text' && !n.value.trim()));
@@ -39,17 +44,23 @@ function splitSentences(children, en) {
     chunks.forEach((chunk, ci) => {
       if (ci > 0) flush();
       if (en) {
+        const prev = cur[cur.length - 1];
+        if (prev && prev.tagName === 'strong' && EN_LABEL.test(chunk)) {
+          cur.push({ type: 'text', value: ':' });
+          flush();
+          chunk = chunk.replace(EN_LABEL, '');
+        }
         const parts = chunk.split(EN_END);
         parts.forEach((p, pi) => {
           if (pi > 0) flush();
           if (p) cur.push({ type: 'text', value: p });
         });
       } else {
-        const parts = chunk.split(ZH_END);
+        const parts = chunk.split(zhEnd);
         for (let i = 0; i < parts.length; i++) {
           let p = parts[i];
           if (!p) continue;
-          if (ZH_END.test(p) && p.length === 1) {
+          if (zhEnd.test(p) && p.length === 1) {
             // 句尾後緊接的收尾引號、括號留在本句
             const m = (parts[i + 1] || '').match(/^[」』）〉》"”]+/);
             if (m) { p += m[0]; parts[i + 1] = parts[i + 1].slice(m[0].length); }
