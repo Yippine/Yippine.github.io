@@ -4,6 +4,15 @@ order: 2
 author: Yippine
 description: "I tried four ways of spelling out requirements for AI (Prompt, Spec, diagrams, and contracts), and each one beat the last yet still exploded, so this post walks through the explosion loop to show how all four roads hit the same problem."
 image: /img/en/02-e1-fig1-v.png
+cards:
+  - card-fos-c01-one-sentence-delivery
+  - card-fos-c02-conversational-dev
+  - card-fos-c03-spec-driven-dev
+  - card-fos-c04-diagrams
+  - card-fos-c05-contracts
+  - card-fos-c06-other-attempts
+  - card-fos-c07-dilemma
+  - card-fos-c08-diagnosis
 ---
 
 # Specs, Diagrams, and Contracts All Exploded: The Explosion Loop of Vibe Coding
@@ -443,8 +452,6 @@ So give the AI everything, and it can't finish reading; give it only half, and i
 Writing a good Spec lets you hit this dilemma a little later, but it doesn't make the dilemma go away.
 
 If you're also using Specs to guide AI coding, leave a comment and tell me: at what page did your Spec stop matching your code?
-
-If you want the details of each stop (how it came about, its upper and lower limits, its boundaries, and why the next stop replaced it), see the [concept card index](/en/cards/).
 
 **Next**: From Classification to Math: Formulas as the Ultimate Bridge Between Humans and AI (in progress), on how I moved from "describing" to "formulas."
 

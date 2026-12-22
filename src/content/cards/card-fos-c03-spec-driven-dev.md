@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C3 Spec 驅動開發"
+image: /img/cards/card-fos-c03-spec-driven-dev-v.png
 ---
 # 概念卡：C3 Spec 驅動開發
 

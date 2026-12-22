@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C5 契約"
+image: /img/cards/card-fos-c05-contracts-v.png
 ---
 # 概念卡：C5 契約
 

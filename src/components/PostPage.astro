@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Video from './Video.astro';
+import CardRefs from './CardRefs.astro';
 import Base from '../layouts/Base.astro';
 import { ui, seriesOf, fosUrl, collectionOf, type Lang } from '../i18n';
 const { lang, post, item } = Astro.props as { lang: Lang; post: any; item: any };
@@ -14,10 +15,11 @@ const Content = post ? (await post.render()).Content : null;
 ---
 {post ? (
   <Base title={post.data.title} description={post.data.description} image={post.data.image} article lang={lang} alt={alt}>
-    <article class="post">
+    <article class="post" data-zoom-group>
       <a class="crumb" href={fosUrl(lang)}>{t.crumb}</a>
       {slug === '00-overview' ? <Video title={post.data.title} /> : <Video title={post.data.title} slug={slug} />}
       <Content />
+      {post.data.cards && <CardRefs ids={post.data.cards} lang={lang} />}
     </article>
   </Base>
 ) : (

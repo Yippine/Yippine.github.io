@@ -6,14 +6,20 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "card": "node tools/card-image/render.mjs"
   },
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "astro": "^4.5.18",
     "katex": "^0.19.1",
+    "photoswipe": "^5.4.4",
     "rehype-katex": "^7.0.1",
+    "rehype-raw": "^7.0.0",
     "remark-math": "^6.0.0",
     "unist-util-visit": "^5.2.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.1"
   }
 }

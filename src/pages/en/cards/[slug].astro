@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
+import ZoomImage from '../../../components/ZoomImage.astro';
+import { ui, cardName } from '../../../i18n';
 export async function getStaticPaths() {
   const cards = (await getCollection('cards-en')).filter((c) => c.slug !== 'index');
   return cards.map((c) => ({ params: { slug: c.slug }, props: { card: c } }));
@@ -8,9 +10,10 @@ export async function getStaticPaths() {
 const { card } = Astro.props;
 const { Content } = await card.render();
 ---
-<Base lang="en" title={card.data.title} alt={`/cards/${card.slug}/`}>
-  <article class="post card-page">
+<Base lang="en" title={card.data.title} image={card.data.image} alt={`/cards/${card.slug}/`}>
+  <article class="post card-page" data-zoom-group>
     <a class="crumb" href="/en/cards/">Concept cards</a>
+    {card.data.image && <ZoomImage src={card.data.image} alt={ui.en.cardImageAlt(cardName(card.data.title))} lang="en" />}
     <Content />
   </article>
 </Base>

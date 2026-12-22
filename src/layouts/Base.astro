@@ -75,6 +75,7 @@ const altPath = alt ?? (lang === 'zh' ? '/en/' : '/');
       © {new Date().getFullYear()} {t.brand}<br />
       <a href="https://github.com/Yippine">GitHub</a> · <a href="https://www.youtube.com/@yippine-ai">YouTube</a>
     </footer>
+    <script>import '../scripts/lightbox';</script>
     <script is:inline>
       // 背景隨捲動換色：頁頂是冷色，越往下暖色層越明顯（顏色在 site.css 的 --bg-a～d）
       (() => {

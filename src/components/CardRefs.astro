@@ -1,0 +1,29 @@
+---
+// 文章底部「這篇的概念卡」：吃文章 frontmatter 的 cards（卡 id 清單），卡名與圖都從卡頁讀，不手寫第二份
+import { getCollection } from 'astro:content';
+import ZoomImage from './ZoomImage.astro';
+import { ui, cardName, cardUrl, type Lang } from '../i18n';
+interface Props { ids: string[]; lang: Lang }
+const { ids, lang } = Astro.props;
+const t = ui[lang];
+const all = await getCollection(lang === 'zh' ? 'cards' : 'cards-en');
+const cards = ids.map((id) => {
+  const card = all.find((c) => c.slug === id);
+  if (!card) throw new Error(`CardRefs：找不到概念卡 ${id}（${lang}）`);
+  const [, no, name] = cardName(card.data.title).match(/^(C\d+)\s+(.+)$/) ?? [null, '', cardName(card.data.title)];
+  return { id, no, name, image: card.data.image };
+});
+---
+<section class="card-refs" data-zoom-group aria-labelledby="card-refs">
+  <h2 id="card-refs">{t.cardRefs}</h2>
+  <p>{t.cardRefsLead}</p>
+  <ul>
+    {cards.map((c) => (
+      <li>
+        <a class="card-ref" href={cardUrl(lang, c.id)}><span class="card-no">{c.no}</span><span>{c.name}</span></a>
+        {c.image && <ZoomImage src={c.image} alt={t.cardImageAlt(`${c.no} ${c.name}`)} lang={lang} lazy />}
+      </li>
+    ))}
+  </ul>
+  <p class="more"><a href={cardUrl(lang)}>{t.cardRefsAll} →</a></p>
+</section>

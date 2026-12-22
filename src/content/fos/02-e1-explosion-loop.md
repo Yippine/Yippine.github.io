@@ -4,6 +4,15 @@ order: 2
 author: 義平
 description: "Prompt、Spec、圖表、契約：我換了四種方式把需求講清楚給 AI，每一種都比前一種好，也每一種都爆了。這篇帶你走一遍爆炸循環，看四條路怎麼撞上同一個問題。"
 image: /img/02-e1-fig1-v.png
+cards:
+  - card-fos-c01-one-sentence-delivery
+  - card-fos-c02-conversational-dev
+  - card-fos-c03-spec-driven-dev
+  - card-fos-c04-diagrams
+  - card-fos-c05-contracts
+  - card-fos-c06-other-attempts
+  - card-fos-c07-dilemma
+  - card-fos-c08-diagnosis
 ---
 
 # Spec、圖表、契約全都爆了：Vibe Coding 的爆炸循環
@@ -537,8 +546,6 @@ Spec 寫得好，能讓你晚一點進這個圈，但沒有讓這個圈消失。
 如果你也在用 Spec 帶 AI 寫程式，歡迎留言告訴我：
 
 你的 Spec 是寫到第幾頁開始跟程式對不上的？
-
-想看每一站的細節（怎麼誕生、上下限、邊界、為什麼被下一站取代），可以讀 [概念卡總表](/cards/)。
 
 **下一篇**：
 

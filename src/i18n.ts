@@ -18,6 +18,8 @@ export const ui = {
     pending: '撰寫中', pendingDesc: '這篇還在寫',
     pendingBody: '這篇還沒寫完，寫好會直接出現在這個網址。可以先讀', pendingLink: '系列總覽', pendingTail: '，裡面有這一段的重點。',
     video: '總覽影片（5 分鐘）',
+    zoom: '放大圖片：', cardImageAlt: (name: string) => `概念卡圖解：${name}`,
+    cardRefs: '這篇的概念卡', cardRefsLead: '每一站的細節：怎麼誕生、上下限、邊界、為什麼被下一站取代。', cardRefsAll: '看概念卡總表',
     seriesSub: '23 篇，從爆炸循環一路寫到 AI 大腦',
   },
   en: {
@@ -35,9 +37,13 @@ export const ui = {
     pending: 'In progress', pendingDesc: 'Still being written',
     pendingBody: 'This post is not finished yet and will appear at this URL when it is. In the meantime, read the ', pendingLink: 'series overview', pendingTail: ', which covers this part.',
     video: 'Overview video (5 min)',
+    zoom: 'Enlarge image: ', cardImageAlt: (name: string) => `Concept card diagram: ${name}`,
+    cardRefs: 'Concept cards in this post', cardRefsLead: 'The details of each stop: how it came about, its upper and lower limits, its boundaries, and why the next stop replaced it.', cardRefsAll: 'See the concept card index',
     seriesSub: '23 posts, from the explosion loop to an AI brain',
   },
 } as const;
 export const seriesOf = (l: Lang) => (l === 'zh' ? zhSeries : enSeries);
 export const collectionOf = (l: Lang) => (l === 'zh' ? 'fos' : 'fos-en');
 export const fosUrl = (l: Lang, slug = '') => `${ui[l].prefix}/fos/${slug ? slug + '/' : ''}`;
+export const cardUrl = (l: Lang, id = '') => `${ui[l].prefix}/cards/${id ? id + '/' : ''}`;
+export const cardName = (title: string) => title.replace(/^(概念卡：|Concept card:\s*)/, '');

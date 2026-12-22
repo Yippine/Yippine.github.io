@@ -1,0 +1,9 @@
+---
+// 元件裡用的可放大圖（markdown 內文的圖由 plugins/zoom-images.mjs 處理）；寬高 build 時讀檔
+import { imageSize } from '../../plugins/image-size.mjs';
+import { ui, type Lang } from '../i18n';
+interface Props { src: string; alt: string; lang: Lang; lazy?: boolean }
+const { src, alt, lang, lazy = false } = Astro.props;
+const { width, height } = await imageSize(src);
+---
+<a class="zoom" href={src} aria-label={`${ui[lang].zoom}${alt}`}><img src={src} alt={alt} width={width} height={height} loading={lazy ? 'lazy' : undefined} /></a>

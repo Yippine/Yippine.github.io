@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C5 Contracts"
+image: /img/en/cards/card-fos-c05-contracts-v.png
 ---
 # Concept card: C5 Contracts
 

@@ -1,0 +1,27 @@
+{
+  "no": 5,
+  "art": "web",
+  "icons": ["robot", "gates"],
+  "zh": {
+    "kind": "概念卡",
+    "title": "契約",
+    "core": "人不看，==機器看==",
+    "problem": ["問題", "AI 不要漂亮，\n它要精確"],
+    "tried": ["試了", "執行前後寫條件，\n機器逐條查"],
+    "gap": ["不夠", "爆在寫完之後，改一處全要追"],
+    "art": { "left": "程式", "right": "契約", "asks": ["重檢哪些契約？", "壞了哪些程式？", "打架聽誰的？", "對哪一版？"] },
+    "next": ["下一步", "還有別的方向嗎？", "C6 其他嘗試"],
+    "source": "出處：作者筆記"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Contracts",
+    "core": "==Machines read it==, humans don't",
+    "problem": ["Problem", "AI needs precision,\nnot prettiness"],
+    "tried": ["Tried", "Conditions before and after, machine-checked"],
+    "gap": ["Not enough", "Every change must be tracked"],
+    "art": { "left": "Code", "right": "Contracts", "asks": ["What to recheck?", "What broke?", "Who wins a clash?", "Which version?"] },
+    "next": ["Next", "Another direction?", "C6 Other attempts"],
+    "source": "Source: author's notes"
+  }
+}

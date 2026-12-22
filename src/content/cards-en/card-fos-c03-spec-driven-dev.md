@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C3 Spec-driven development"
+image: /img/en/cards/card-fos-c03-spec-driven-dev-v.png
 ---
 # Concept card: C3 Spec-driven development
 

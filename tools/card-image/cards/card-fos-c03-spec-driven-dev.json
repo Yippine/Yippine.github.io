@@ -1,0 +1,27 @@
+{
+  "no": 3,
+  "art": "multiply",
+  "icons": ["chat-gone", "spec-check"],
+  "zh": {
+    "kind": "概念卡",
+    "title": "Spec 驅動開發",
+    "core": "==人先審 Spec==，再請 AI 照著做",
+    "problem": ["問題", "對話一關，\n定義就沒了"],
+    "tried": ["試了", "寫下來留得住，\n動工前就能審"],
+    "gap": ["不夠", "情況會相乘，10 個功能估上萬頁"],
+    "art": { "rows": [["10", "功能"], ["4", "角色"], ["5", "狀態"]], "total": "200", "unit": "種情況", "note": "示意" },
+    "next": ["下一步", "能不能不要用字？", "C4 圖表"],
+    "source": "出處：作者筆記與估算"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Spec-driven development",
+    "core": "==Review the Spec==, then AI builds it",
+    "problem": ["Problem", "Close the chat,\nlose the definition"],
+    "tried": ["Tried", "Write it down,\nreview it first"],
+    "gap": ["Not enough", "10 features → est. 10,000 pages"],
+    "art": { "rows": [["10", "features"], ["4", "roles"], ["5", "states"]], "total": "200", "unit": "cases", "note": "example" },
+    "next": ["Next", "Stop using words?", "C4 Diagrams"],
+    "source": "Source: author's estimate"
+  }
+}
