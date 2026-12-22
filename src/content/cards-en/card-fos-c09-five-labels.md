@@ -12,7 +12,7 @@ title: "Concept card: C9 Five classification labels"
 | Peak | The day of 2025-09-18 itself (overview 1.1); the author questioned it soon after | Author's FOS evolution log (2025-09) |
 | Function | Describe every situation with five labels: who, what, to what, how, and when | Author's FOS evolution log (2025-09) |
 | Purpose | Cover common situations with a very short definition | Author's FOS evolution log (2025-09) |
-| Scenario | The notes from then claim all 20 common situations were covered and the AI got 12/12 combinations right; no test record was found in the original machine's backup | Author's FOS evolution log (2025-09) |
+| Scenario | The notes from then claim all 20 common situations were covered and the AI got 12/12 combinations right; the test records can no longer be found | Author's FOS evolution log (2025-09) |
 | Upper limit | In essence it is still a 5W/SWOT-style breakdown, which lists cases and is not a formula (the author's own doubt) | Author's FOS evolution log (2025-09) |
 | Lower limit | The definition is only 15 lines and complexity grows linearly; a very low barrier | Author's FOS evolution log (2025-09) |
 | Boundary | Fits organizing your thinking; does not fit as a generation rule | Author's account |
