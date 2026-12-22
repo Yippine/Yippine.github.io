@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C8 診斷"
+image: /img/cards/card-fos-c08-diagnosis-v.png
 ---
 # 概念卡：C8 診斷
 

@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C7 Dilemma"
+image: /img/en/cards/card-fos-c07-dilemma-v.png
 ---
 # Concept card: C7 Dilemma
 

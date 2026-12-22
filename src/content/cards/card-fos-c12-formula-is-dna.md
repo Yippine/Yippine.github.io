@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C12 公式是 DNA"
+image: /img/cards/card-fos-c12-formula-is-dna-v.png
 ---
 # 概念卡：C12 公式是 DNA
 

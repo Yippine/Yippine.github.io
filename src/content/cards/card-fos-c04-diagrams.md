@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C4 圖表"
+image: /img/cards/card-fos-c04-diagrams-v.png
 ---
 # 概念卡：C4 圖表
 

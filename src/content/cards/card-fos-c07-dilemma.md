@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C7 兩難"
+image: /img/cards/card-fos-c07-dilemma-v.png
 ---
 # 概念卡：C7 兩難
 

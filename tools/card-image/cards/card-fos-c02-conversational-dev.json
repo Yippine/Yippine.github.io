@@ -1,0 +1,76 @@
+{
+  "no": 2,
+  "art": "crumble",
+  "icons": [
+    "talk-code",
+    "back-forth"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "對話式開發",
+    "core": "用白話聊，==邊講邊改==",
+    "problem": [
+      "問題",
+      "想一句話交付，\n先用白話跟 AI 說"
+    ],
+    "tried": [
+      "試了",
+      "哪裡不對就糾正，\n它一句一句改"
+    ],
+    "gap": [
+      "不夠",
+      "對話一關，糾正全都不見"
+    ],
+    "art": {
+      "fixes": [
+        "幾天內可退？",
+        "拆封能退嗎？",
+        "退卡片或點數？"
+      ],
+      "again": [
+        "下次",
+        "從頭講"
+      ]
+    },
+    "next": [
+      "下一步",
+      "把定義寫下來？",
+      "C3 Spec 驅動開發"
+    ],
+    "source": "出處：作者筆記"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Conversational development",
+    "core": "Plain talk, ==revise as you go==",
+    "problem": [
+      "Problem",
+      "Get closer to one-sentence delivery"
+    ],
+    "tried": [
+      "Tried",
+      "Correct it, one sentence at a time"
+    ],
+    "gap": [
+      "Not enough",
+      "Chat closes, corrections vanish"
+    ],
+    "art": {
+      "fixes": [
+        "How many days?",
+        "Opened items?",
+        "Card or points?"
+      ],
+      "again": [
+        "Next time",
+        "start over"
+      ]
+    },
+    "next": [
+      "Next",
+      "Write it down?",
+      "C3 Spec-driven"
+    ],
+    "source": "Source: author's notes"
+  }
+}

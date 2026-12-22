@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C6 Other attempts"
+image: /img/en/cards/card-fos-c06-other-attempts-v.png
 ---
 # Concept card: C6 Other attempts
 

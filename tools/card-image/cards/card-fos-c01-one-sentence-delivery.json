@@ -1,0 +1,68 @@
+{
+  "no": 1,
+  "art": "iceberg",
+  "icons": [
+    "one-line",
+    "site-done"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "一句話交付",
+    "core": "你說一句，==AI 全部做完==",
+    "problem": [
+      "目標",
+      "我只提需求，\n只負責看結果"
+    ],
+    "tried": [
+      "現在",
+      "頂尖模型一句話，\n就能交出網站"
+    ],
+    "gap": [
+      "不夠",
+      "需求越短，AI 猜得越多"
+    ],
+    "art": {
+      "said": "「我要一個電商網站」",
+      "unsaid": [
+        "你沒說的事",
+        "AI 用猜的"
+      ]
+    },
+    "next": [
+      "下一步",
+      "先一來一往聊？",
+      "C2 對話式開發"
+    ],
+    "source": "出處：作者筆記"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "One-sentence delivery",
+    "core": "You say it, ==AI does the rest==",
+    "problem": [
+      "Goal",
+      "State the need,\nsee the result"
+    ],
+    "tried": [
+      "Today",
+      "Top models ship a site from a sentence"
+    ],
+    "gap": [
+      "Not enough",
+      "Say less, and AI guesses more"
+    ],
+    "art": {
+      "said": "“I want an e-commerce site”",
+      "unsaid": [
+        "What you",
+        "didn't say"
+      ]
+    },
+    "next": [
+      "Next",
+      "Talk it through?",
+      "C2 Conversation"
+    ],
+    "source": "Source: author's notes"
+  }
+}

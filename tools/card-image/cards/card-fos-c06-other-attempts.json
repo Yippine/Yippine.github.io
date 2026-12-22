@@ -1,0 +1,94 @@
+{
+  "no": 6,
+  "art": "race",
+  "icons": [
+    "four-dead",
+    "contest"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "其他嘗試",
+    "core": "==四種策略==，沒有一組落地",
+    "problem": [
+      "問題",
+      "四條主路都爆，\n我不甘心"
+    ],
+    "tried": [
+      "試了",
+      "讓幾個 AI 比賽，\n各出一招"
+    ],
+    "gap": [
+      "不夠",
+      "不是又爆，就是做不出來"
+    ],
+    "art": {
+      "lanes": [
+        [
+          "超詳細 Spec",
+          "情況相乘"
+        ],
+        [
+          "基因池",
+          "工程太大"
+        ],
+        [
+          "單一精簡 Spec",
+          "歷史爆炸"
+        ],
+        [
+          "量子躍遷",
+          "沒有量子電腦"
+        ]
+      ]
+    },
+    "next": [
+      "下一步",
+      "都卡在哪裡？",
+      "C7 兩難"
+    ],
+    "source": "出處：作者筆記"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Other attempts",
+    "core": "==Four new ideas==, none adopted",
+    "problem": [
+      "Problem",
+      "Four main paths exploded"
+    ],
+    "tried": [
+      "Tried",
+      "AI teams, one strategy each"
+    ],
+    "gap": [
+      "Not enough",
+      "They explode or can't be built"
+    ],
+    "art": {
+      "lanes": [
+        [
+          "Ultra-detailed Spec",
+          "cases multiply"
+        ],
+        [
+          "Gene pool",
+          "huge project"
+        ],
+        [
+          "Minimal Spec",
+          "history explodes"
+        ],
+        [
+          "Quantum leap",
+          "can't be built"
+        ]
+      ]
+    },
+    "next": [
+      "Next",
+      "Stuck on what?",
+      "C7 Dilemma"
+    ],
+    "source": "Source: author's notes"
+  }
+}

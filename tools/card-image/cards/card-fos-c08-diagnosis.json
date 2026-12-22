@@ -1,0 +1,72 @@
+{
+  "no": 8,
+  "art": "xray",
+  "icons": [
+    "steps-burst",
+    "side-by-side"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "診斷",
+    "core": "四個失敗，==同一個病因==",
+    "problem": [
+      "問題",
+      "一種比一種好，\n為什麼都爆？"
+    ],
+    "tried": [
+      "做法",
+      "把四條路\n並排來看"
+    ],
+    "gap": [
+      "病因",
+      "都在「描述」，不是「計算」"
+    ],
+    "art": {
+      "names": [
+        "對話",
+        "Spec",
+        "圖表",
+        "契約"
+      ],
+      "cause": "一條一條列情況"
+    },
+    "next": [
+      "下一步",
+      "改用公式定義？",
+      "C9 五個分類標籤"
+    ],
+    "source": "出處：作者筆記"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Diagnosis",
+    "core": "Four failures, ==one cause==",
+    "problem": [
+      "Problem",
+      "Each was better, yet all exploded"
+    ],
+    "tried": [
+      "Method",
+      "Look at all four side by side"
+    ],
+    "gap": [
+      "Cause",
+      "They describe, not compute"
+    ],
+    "art": {
+      "names": [
+        "Chat",
+        "Spec",
+        "Diagrams",
+        "Contracts"
+      ],
+      "cause": "listing cases one by one"
+    },
+    "next": [
+      "Next",
+      "Use formulas?",
+      "C9 Five labels"
+    ],
+    "source": "Source: author's notes"
+  }
+}

@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C12 Formula is DNA"
+image: /img/en/cards/card-fos-c12-formula-is-dna-v.png
 ---
 # Concept card: C12 Formula is DNA
 

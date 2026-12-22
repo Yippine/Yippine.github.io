@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C11 齒輪上下文"
+image: /img/cards/card-fos-c11-gear-context-v.png
 ---
 # 概念卡：C11 齒輪上下文
 

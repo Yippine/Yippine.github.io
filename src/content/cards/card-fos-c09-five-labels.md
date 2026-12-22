@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C9 五個分類標籤"
+image: /img/cards/card-fos-c09-five-labels-v.png
 ---
 # 概念卡：C9 五個分類標籤
 

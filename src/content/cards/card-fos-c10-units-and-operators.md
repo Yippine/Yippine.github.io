@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C10 基本單位＋運算符"
+image: /img/cards/card-fos-c10-units-and-operators-v.png
 ---
 # 概念卡：C10 基本單位＋運算符
 

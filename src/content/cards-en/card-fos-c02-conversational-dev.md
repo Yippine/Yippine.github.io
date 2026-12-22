@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C2 Conversational development"
+image: /img/en/cards/card-fos-c02-conversational-dev-v.png
 ---
 # Concept card: C2 Conversational development
 

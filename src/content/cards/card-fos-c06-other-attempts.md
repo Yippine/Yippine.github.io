@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C6 其他嘗試"
+image: /img/cards/card-fos-c06-other-attempts-v.png
 ---
 # 概念卡：C6 其他嘗試
 

@@ -1,0 +1,64 @@
+{
+  "no": 7,
+  "art": "dilemma",
+  "icons": [
+    "how-much",
+    "all-or-part"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "兩難",
+    "core": "==全懂會爆==，懂一半會壞",
+    "problem": [
+      "問題",
+      "AI 動手之前，\n要先知道多少？"
+    ],
+    "tried": [
+      "兩種答案",
+      "全部告訴它，\n或只給相關的"
+    ],
+    "gap": [
+      "都會壞",
+      "補了這邊，又掉回那邊"
+    ],
+    "art": {
+      "all": "全給：讀不完",
+      "part": "挑漏：另寫一套",
+      "loop": "補說明"
+    },
+    "next": [
+      "下一步",
+      "問題在寫法本身？",
+      "C8 診斷"
+    ],
+    "source": "出處：作者筆記"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Dilemma",
+    "core": "==Too much explodes==, too little breaks",
+    "problem": [
+      "Problem",
+      "How much must AI know first?"
+    ],
+    "tried": [
+      "Two answers",
+      "Everything, or only what is relevant"
+    ],
+    "gap": [
+      "Both fail",
+      "Fix one, fall into the other"
+    ],
+    "art": {
+      "all": "Can't read it all",
+      "part": "Adds a duplicate",
+      "loop": "explain"
+    },
+    "next": [
+      "Next",
+      "Is it how we write?",
+      "C8 Diagnosis"
+    ],
+    "source": "Source: author's notes"
+  }
+}

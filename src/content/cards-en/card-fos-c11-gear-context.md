@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C11 Gear context"
+image: /img/en/cards/card-fos-c11-gear-context-v.png
 ---
 # Concept card: C11 Gear context
 

@@ -1,0 +1,76 @@
+{
+  "no": 13,
+  "art": "tested-corner",
+  "icons": [
+    "stronger-ask",
+    "compress"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "模型中立的壓縮介面",
+    "core": "==同一套規則==，三家工具都讀得懂",
+    "problem": [
+      "問題",
+      "模型一直變強，\n公式還有價值嗎？"
+    ],
+    "tried": [
+      "試了",
+      "22 組文件，平均\n壓到 0.40 倍"
+    ],
+    "gap": [
+      "不夠",
+      "撐得到上萬嗎？只實測到 513"
+    ],
+    "art": {
+      "done": [
+        "個 Skills",
+        "實測過"
+      ],
+      "rest": [
+        "上萬 Skills",
+        "還沒驗證"
+      ],
+      "qX": 560
+    },
+    "next": [
+      "下一步",
+      "補對照實驗",
+      "第 9 篇：刪掉說明照樣選對"
+    ],
+    "source": "出處：作者實測（2026-12）"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Model-neutral compression interface",
+    "core": "==One rule set==, readable by three tools",
+    "problem": [
+      "Problem",
+      "Do formulas still matter?"
+    ],
+    "tried": [
+      "Tried",
+      "22 document sets, 0.40x on average"
+    ],
+    "gap": [
+      "Not enough",
+      "Scale only tested up to 513"
+    ],
+    "art": {
+      "done": [
+        "Skills",
+        "tested"
+      ],
+      "rest": [
+        "10,000+ Skills",
+        "unproven"
+      ],
+      "qX": 530
+    },
+    "next": [
+      "Next",
+      "Run A/B test",
+      "Part 9: No descriptions"
+    ],
+    "source": "Source: author's measurement (2026-12)"
+  }
+}

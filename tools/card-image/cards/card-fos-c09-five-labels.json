@@ -1,0 +1,96 @@
+{
+  "no": 9,
+  "art": "sort-rows",
+  "icons": [
+    "endless-list",
+    "tags"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "五個分類標籤",
+    "core": "排整齊了，==情況一種都沒少==",
+    "problem": [
+      "問題",
+      "一條一條列，\n想要能「生成」"
+    ],
+    "tried": [
+      "試了",
+      "五個標籤，\n定義只有 15 行"
+    ],
+    "gap": [
+      "不夠",
+      "還是在列情況，不是公式"
+    ],
+    "art": {
+      "tags": [
+        "誰",
+        "做什麼",
+        "對什麼",
+        "怎麼做",
+        "何時"
+      ],
+      "cols": [
+        72,
+        124,
+        124,
+        124,
+        94
+      ],
+      "before": "種情況",
+      "still": "還是",
+      "after": "種",
+      "numX": 404,
+      "note": "示意"
+    },
+    "next": [
+      "下一步",
+      "要構造，不是分類",
+      "C10 單位＋運算符"
+    ],
+    "source": "出處：作者的 FOS 演化紀錄（2025-09）"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Five classification labels",
+    "core": "Tidier, but ==not one fewer==",
+    "problem": [
+      "Problem",
+      "Listing cases,\nnot generating"
+    ],
+    "tried": [
+      "Tried",
+      "Five labels,\n15-line definition"
+    ],
+    "gap": [
+      "Not enough",
+      "Still listing, not a formula"
+    ],
+    "art": {
+      "tags": [
+        "Who",
+        "What",
+        "To what",
+        "How",
+        "When"
+      ],
+      "cols": [
+        88,
+        104,
+        146,
+        94,
+        106
+      ],
+      "before": "cases",
+      "still": "Still",
+      "after": "cases",
+      "numX": 418,
+      "note": "example"
+    },
+    "next": [
+      "Next",
+      "Build, not sort",
+      "C10 Units and operators"
+    ],
+    "source": "Source: author's FOS log (2025-09)"
+  }
+}

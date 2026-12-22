@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C8 Diagnosis"
+image: /img/en/cards/card-fos-c08-diagnosis-v.png
 ---
 # Concept card: C8 Diagnosis
 

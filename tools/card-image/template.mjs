@@ -1,6 +1,8 @@
 // 概念卡圖版型（1080×1920）。必讀內容都在 .core（x 96–950、y 300–1250）；.foot 放下一張、路線、出處（Shorts 介面會蓋到，不放必讀內容）
-import { icons } from './art/icons.mjs';
+import { icons as baseIcons } from './art/icons.mjs';
+import { icons as formulaIcons } from './art/icons-formula.mjs';
 
+const icons = { ...baseIcons, ...formulaIcons };
 const ROUTE = 13; // FOS 演化路線的卡數（/cards/ 卡庫）
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const rich = (s) => esc(s).replace(/==(.+?)==/g, '<mark>$1</mark>').replace(/\n/g, '<br>');

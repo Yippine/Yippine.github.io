@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C10 Basic units and operators"
+image: /img/en/cards/card-fos-c10-units-and-operators-v.png
 ---
 # Concept card: C10 Basic units and operators
 

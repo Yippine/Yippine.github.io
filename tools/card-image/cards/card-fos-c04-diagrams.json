@@ -1,0 +1,66 @@
+{
+  "no": 4,
+  "art": "wall",
+  "icons": [
+    "text-page",
+    "flow"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "圖表",
+    "core": "用圖代替字，==關係一眼看到==",
+    "problem": [
+      "問題",
+      "讀完一整頁字，\n才拼得出關係"
+    ],
+    "tried": [
+      "試了",
+      "流程圖看先後，\n架構圖看誰連誰"
+    ],
+    "gap": [
+      "不夠",
+      "省略的細節，AI 偏偏都需要"
+    ],
+    "art": {
+      "overview": "全局圖",
+      "back": "補回細節",
+      "unit": "種情況",
+      "note": "示意"
+    },
+    "next": [
+      "下一步",
+      "到底是誰在讀？",
+      "C5 契約"
+    ],
+    "source": "出處：作者筆記"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Diagrams",
+    "core": "Fewer words, ==see how it connects==",
+    "problem": [
+      "Problem",
+      "A whole page for\none relationship"
+    ],
+    "tried": [
+      "Tried",
+      "Flowcharts, architecture diagrams"
+    ],
+    "gap": [
+      "Not enough",
+      "AI needs the omitted detail"
+    ],
+    "art": {
+      "overview": "Overview",
+      "back": "Add detail",
+      "unit": "cases",
+      "note": "example"
+    },
+    "next": [
+      "Next",
+      "Who is reading?",
+      "C5 Contracts"
+    ],
+    "source": "Source: author's notes"
+  }
+}

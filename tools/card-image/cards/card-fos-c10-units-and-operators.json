@@ -1,0 +1,92 @@
+{
+  "no": 10,
+  "art": "swap-read",
+  "icons": [
+    "build-not-sort",
+    "units-ops"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "基本單位＋運算符",
+    "core": "==換一項==，就換一個功能",
+    "problem": [
+      "問題",
+      "要的是「構造」，\n不是「分類」"
+    ],
+    "tried": [
+      "試了",
+      "四種基本單位，\n用加減乘除組合"
+    ],
+    "gap": [
+      "不夠",
+      "AI 靠機率理解，會漏、會誤讀"
+    ],
+    "art": {
+      "terms": [
+        "登入 v2",
+        "登入 v1",
+        "舊密碼",
+        "雙重驗證"
+      ],
+      "ai": "AI 讀",
+      "reads": [
+        "讀對",
+        "漏掉",
+        "誤讀"
+      ],
+      "markX": [
+        46,
+        46,
+        46
+      ]
+    },
+    "next": [
+      "下一步",
+      "怎麼載入才不爆？",
+      "C11 齒輪上下文"
+    ],
+    "source": "出處：作者的 FOS 演化紀錄（2025-09）"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Basic units and operators",
+    "core": "==Swap one term==, swap one feature",
+    "problem": [
+      "Problem",
+      "Construct,\nnot classify"
+    ],
+    "tried": [
+      "Tried",
+      "Four basic units\nplus operators"
+    ],
+    "gap": [
+      "Not enough",
+      "AI can miss or misread"
+    ],
+    "art": {
+      "terms": [
+        "Login v2",
+        "Login v1",
+        "Old password",
+        "2FA"
+      ],
+      "ai": "AI reads",
+      "reads": [
+        "Right",
+        "Missed",
+        "Misread"
+      ],
+      "markX": [
+        64,
+        72,
+        80
+      ]
+    },
+    "next": [
+      "Next",
+      "How to load it?",
+      "C11 Gear context"
+    ],
+    "source": "Source: author's FOS log (2025-09)"
+  }
+}

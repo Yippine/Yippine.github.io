@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C1 一句話交付"
+image: /img/cards/card-fos-c01-one-sentence-delivery-v.png
 ---
 # 概念卡：C1 一句話交付
 

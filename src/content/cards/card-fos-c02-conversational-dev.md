@@ -1,5 +1,6 @@
 ---
 title: "概念卡：C2 對話式開發"
+image: /img/cards/card-fos-c02-conversational-dev-v.png
 ---
 # 概念卡：C2 對話式開發
 

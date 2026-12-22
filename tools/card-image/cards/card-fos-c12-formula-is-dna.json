@@ -1,0 +1,84 @@
+{
+  "no": 12,
+  "art": "dna-tree",
+  "icons": [
+    "rules-pile",
+    "sprout"
+  ],
+  "zh": {
+    "kind": "概念卡",
+    "title": "公式是 DNA",
+    "core": "==只記怎麼長==，不列每種情況",
+    "problem": [
+      "問題",
+      "規則越列越多，\n草稿被退回重寫"
+    ],
+    "tried": [
+      "試了",
+      "只留三類規則，\n其他放回筆記"
+    ],
+    "gap": [
+      "不夠",
+      "AI 會長歪，要靠規則閘補漏"
+    ],
+    "art": {
+      "rules": [
+        "存在律",
+        "硬約束",
+        "邊界定義"
+      ],
+      "leadX": [
+        168,
+        168,
+        204
+      ],
+      "gate": "規則閘",
+      "gateX": 723,
+      "drift": "長歪"
+    },
+    "next": [
+      "下一步",
+      "模型變強後還成立嗎？",
+      "C13 壓縮介面"
+    ],
+    "source": "出處：作者筆記（2026-04）"
+  },
+  "en": {
+    "kind": "Concept card",
+    "title": "Formula is DNA",
+    "core": "==Record how it grows==, not every case",
+    "problem": [
+      "Problem",
+      "Rules kept\npiling up"
+    ],
+    "tried": [
+      "Tried",
+      "Keep three kinds,\nmove the rest out"
+    ],
+    "gap": [
+      "Not enough",
+      "AI drifts, so gates catch it"
+    ],
+    "art": {
+      "rules": [
+        "Existence laws",
+        "Hard constraints",
+        "Boundaries"
+      ],
+      "leadX": [
+        312,
+        348,
+        264
+      ],
+      "gate": "Rule gate",
+      "gateX": 723,
+      "drift": "Drift"
+    },
+    "next": [
+      "Next",
+      "Stronger models?",
+      "C13 Compression"
+    ],
+    "source": "Source: author's notes (2026-04)"
+  }
+}

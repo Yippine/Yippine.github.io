@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C4 Diagrams"
+image: /img/en/cards/card-fos-c04-diagrams-v.png
 ---
 # Concept card: C4 Diagrams
 

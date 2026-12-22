@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C1 One-sentence delivery"
+image: /img/en/cards/card-fos-c01-one-sentence-delivery-v.png
 ---
 # Concept card: C1 One-sentence delivery
 

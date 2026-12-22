@@ -1,5 +1,6 @@
 ---
 title: "Concept card: C9 Five classification labels"
+image: /img/en/cards/card-fos-c09-five-labels-v.png
 ---
 # Concept card: C9 Five classification labels
 
