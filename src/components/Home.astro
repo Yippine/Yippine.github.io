@@ -29,7 +29,7 @@ const fig = lang === 'en' ? '/img/en/00-overview-fig1-v.png' : '/img/00-overview
       <img src={fig} alt={first.title} width="480" height="658" />
     </a>
   </section>
-  {video.id && <section id="video"><h2 class="plain">{t.video}</h2><Video title={t.video} /></section>}
+  {video.id && <section id="video"><h2 class="plain">{t.video}</h2><Video title={t.video} lang={lang} /></section>}
   <section>
     <h2 class="plain">{t.latest}</h2>
     <ul class="cards">

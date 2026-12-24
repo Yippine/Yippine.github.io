@@ -1,24 +1,54 @@
 ---
-// YouTube 嵌入（隱私模式＋點了才載入）。影片 id 寫在 src/data/video.json：id＝總覽影片，posts[slug]＝各篇文章頂部影片；空字串＝尚未公開，整塊不顯示
+// YouTube 嵌入（隱私模式＋點了才載入）。影片 id 寫在 src/data/video.json：id＝總覽影片，posts[slug]＝各篇文章頂部影片；沒寫＝整塊不顯示。
+// 排程中的片可以先嵌：posts[slug] 寫 { "id": "...", "at": "2026-12-24T16:00:00+08:00" }，at 之前顯示公開時間、不載入播放器，時間到自動可播，不用再推一次。
+// 剛公開時 YouTube 嵌入端可能還回「私人影片」（onError）：退回封面並提示，再點就重新載入；不留住壞掉的播放器。
 import video from '../data/video.json';
-const { title = 'FOS Overview', slug } = Astro.props;
-const id = slug ? ((video as any).posts?.[slug] ?? '') : video.id;
+const { title = 'FOS Overview', slug, lang = 'zh' } = Astro.props;
+const entry = slug ? (video as any).posts?.[slug] : video.id;
+const { id, at } = typeof entry === 'string' ? { id: entry, at: undefined } : (entry ?? {});
+const when = at && new Intl.DateTimeFormat(lang === 'zh' ? 'zh-TW' : 'en-US', { timeZone: 'Asia/Taipei', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(at)).replace(/(\d+)月(\d+)日/, '$1 月 $2 日');
+const soon = when && (lang === 'zh' ? `影片將於 ${when}（台灣時間）公開` : `Video goes public on ${when} (Taipei time)`);
+const retry = lang === 'zh' ? '暫時無法播放，請過幾分鐘再點一次' : 'Can’t play yet. Try again in a few minutes.';
 ---
 {id && (
   <div class="video">
-    <lite-yt data-id={id} data-title={title} style={`background-image:url(https://i.ytimg.com/vi/${id}/hqdefault.jpg)`}>
+    <lite-yt data-id={id} data-title={title} data-at={at} data-soon={soon} data-retry={retry}>
       <button type="button" aria-label={`Play: ${title}`}></button>
+      <p role="status" hidden></p>
     </lite-yt>
   </div>
   <script is:inline>
     customElements.get('lite-yt') || customElements.define('lite-yt', class extends HTMLElement {
       connectedCallback() {
-        this.addEventListener('click', () => {
-          const f = document.createElement('iframe');
-          f.src = `https://www.youtube-nocookie.com/embed/${this.dataset.id}?autoplay=1&rel=0`;
-          f.title = this.dataset.title; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
-          this.replaceChildren(f);
-        }, { once: true });
+        this.btn = this.querySelector('button'); this.note = this.querySelector('p');
+        this.addEventListener('click', () => { if (!this.btn.hidden && !this.frame) this.play(); });
+        addEventListener('message', (e) => this.onPlayer(e));
+        this.open();
+      }
+      say(text) { this.note.textContent = text || ''; this.note.hidden = !text; }
+      // 公開時間到了才放封面與播放鈕；長時間開著的分頁每分鐘自己再看一次
+      open() {
+        const wait = this.dataset.at ? Date.parse(this.dataset.at) - Date.now() : 0;
+        this.btn.hidden = wait > 0;
+        this.say(wait > 0 && this.dataset.soon);
+        if (wait > 0) setTimeout(() => this.open(), Math.min(wait, 60000));
+        else this.style.backgroundImage = `url(https://i.ytimg.com/vi/${this.dataset.id}/hqdefault.jpg)`;
+      }
+      play() {
+        const f = this.frame = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${this.dataset.id}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+        f.title = this.dataset.title; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+        f.onload = () => {
+          for (const m of [{ event: 'listening' }, { event: 'command', func: 'addEventListener', args: ['onError'] }])
+            f.contentWindow.postMessage(JSON.stringify({ ...m, id: 1, channel: 'widget' }), 'https://www.youtube-nocookie.com');
+        };
+        this.say(''); this.append(f);
+      }
+      onPlayer(e) {
+        if (!this.frame || e.source !== this.frame.contentWindow || e.origin !== 'https://www.youtube-nocookie.com') return;
+        let d; try { d = JSON.parse(e.data); } catch { return; }
+        if (d.event !== 'onError') return;
+        this.frame.remove(); this.frame = null; this.say(this.dataset.retry);
       }
     });
   </script>
